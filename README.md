@@ -2,7 +2,7 @@
 
 A **zero-data-leakage**, dataset-agnostic data cleaning, governance, and executive analytics pipeline powered by **local Ollama LLMs**, **Pydantic** strict schema validation, **PostgreSQL**, **Plotly/Matplotlib**, and **Streamlit**.
 
-![Executive Analytics Dashboard Preview](outputs/dashboard_preview.png)
+![Local AI Data Governance Streamlit UI](screenshots/01_live_analytics.png)
 
 ---
 
@@ -57,7 +57,12 @@ local-ai-data-governance/
 │   ├── llm_client.py           # Ollama API client & Pydantic schema/entity models
 │   ├── cleaner.py              # Dataset-agnostic CSV cleaning & audit logging
 │   ├── database.py             # PostgreSQL auto-provisioning, tables & views
-│   └── dashboard.py            # 4-panel executive dashboard generator (HTML + PNG)
+│   ├── dashboard.py            # 4-panel executive dashboard generator (HTML + PNG)
+├── screenshots/                # Live Streamlit UI screenshots across all 4 tabs
+│   ├── 01_live_analytics.png
+│   ├── 02_ai_audit_log.png
+│   ├── 03_executive_summary.png
+│   └── 04_clean_records.png
 └── outputs/
     ├── cleaned_data.csv
     ├── audit_log.csv
@@ -90,10 +95,27 @@ Executed against `SaaS-Sales.csv` (9,994 raw lines → **9,993** deduplicated re
 
 ### Sample AI Entity Standardizations (`ai_audit_log`)
 
-- `Bank of America Corp.` → `Bank of America` *(Removed unnecessary suffix)*
-- `Exxon Mobil` → `ExxonMobil` *(Removed inconsistent legal suffix)*
-- `J.P. Morgan Chase & Co.` → `J.P. Morgan Chase` *(Removed unnecessary suffix)*
-- `State Farm Insurance Cos.` → `State Farm Insurance` *(Removed unnecessary suffix)*
+- `Bank of America Corp.` → `Bank of America` *(Removed inconsistent legal suffix)*
+- `State Farm Insurance Cos.` → `State Farm Insurance` *(Removed inconsistent legal suffix)*
+
+---
+
+## Live UI & Dashboard Gallery
+
+### 1. Live Analytics & CSV Ingestion Sidebar
+![Live Analytics Tab](screenshots/01_live_analytics.png)
+
+### 2. AI Governance Audit Trail (`ai_audit_log`)
+![AI Audit Log Tab](screenshots/02_ai_audit_log.png)
+
+### 3. Ollama Executive Summary
+![Executive Summary Tab](screenshots/03_executive_summary.png)
+
+### 4. Standardized Clean Records (`universal_kpi_view`)
+![Clean Records Tab](screenshots/04_clean_records.png)
+
+### 5. Automated 4-Panel Executive Export (`outputs/dashboard_preview.png`)
+![Automated 4-Panel Executive Export](outputs/dashboard_preview.png)
 
 ---
 
