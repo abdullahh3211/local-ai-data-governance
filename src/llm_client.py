@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+from pathlib import Path
 import re
 from typing import Any
 
@@ -12,6 +13,41 @@ from pydantic import BaseModel, Field, field_validator
 
 
 OLLAMA_BASE_URL = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")
+ENTITY_CACHE_PATH = Path("outputs/.entity_cache.json")
+
+_CANDIDATE_PATTERN = re.compile(
+    r"(\b(corp|corporation|inc|incorporated|llc|ltd|limited|co|cos|plc|gmbh|lp|llp|holdings|group)\b\.?"
+    r"|\s{2,}|^\s|\s$|[,;]+$)",
+    flags=re.IGNORECASE,
+)
+
+
+def _needs_llm_standardization(name: str) -> bool:
+    """Return True only if an entity name looks like it may need LLM standardization."""
+    if not name or len(name) <= 2:
+        return False
+    if _CANDIDATE_PATTERN.search(name):
+        return True
+    if name.isupper() or name.islower():
+        return True
+    return False
+
+
+def _load_entity_cache() -> dict[str, dict[str, str]]:
+    if ENTITY_CACHE_PATH.exists():
+        try:
+            return json.loads(ENTITY_CACHE_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            return {}
+    return {}
+
+
+def _save_entity_cache(cache: dict[str, dict[str, str]]) -> None:
+    try:
+        ENTITY_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        ENTITY_CACHE_PATH.write_text(json.dumps(cache, indent=2), encoding="utf-8")
+    except Exception:
+        pass
 
 
 class UniversalSchemaMapping(BaseModel):
@@ -158,11 +194,31 @@ def standardize_entities_with_llm(
     base_url: str = OLLAMA_BASE_URL,
     batch_size: int = 60,
 ) -> list[EntityStandardizationItem]:
-    """Standardize entity names in batches using local Ollama + Pydantic validation."""
-    results: list[EntityStandardizationItem] = []
+    """Standardize candidate entity names in batches using local cache + Ollama + Pydantic."""
+    cache = _load_entity_cache()
+    results_by_orig: dict[str, EntityStandardizationItem] = {}
+    candidates: list[str] = []
 
-    for i in range(0, len(unique_entities), batch_size):
-        batch = unique_entities[i : i + batch_size]
+    for orig in unique_entities:
+        normalized_ws = re.sub(r"\s+", " ", orig.strip())
+        if orig in cache:
+            cached = cache[orig]
+            results_by_orig[orig] = EntityStandardizationItem(
+                original_value=orig,
+                cleaned_value=cached.get("cleaned_value", normalized_ws),
+                reason=cached.get("reason", "Cached LLM standardization"),
+            )
+        elif _needs_llm_standardization(orig):
+            candidates.append(orig)
+        else:
+            results_by_orig[orig] = EntityStandardizationItem(
+                original_value=orig,
+                cleaned_value=normalized_ws,
+                reason="Already canonical" if normalized_ws == orig else "Normalized whitespace",
+            )
+
+    for i in range(0, len(candidates), batch_size):
+        batch = candidates[i : i + batch_size]
         prompt = f"""You are a data governance steward standardizing organization and entity names.
 Review the input entity names below and ONLY include entities that need standardization:
 - Remove inconsistent legal suffixes where appropriate (e.g., "Bank of America Corp." -> "Bank of America", "Coca-Cola Co." -> "Coca-Cola", "AT&T Inc." -> "AT&T", "Walt Disney Co." -> "Walt Disney") unless essential to distinguish the brand.
@@ -176,7 +232,7 @@ Return ONLY a valid JSON object with key "mappings" containing a list of objects
 "original_value", "cleaned_value", "reason"."""
 
         try:
-            raw = _ollama_generate(prompt, model=model, base_url=base_url, json_mode=True, num_predict=1024, timeout=180)
+            raw = _ollama_generate(prompt, model=model, base_url=base_url, json_mode=True, num_predict=512, timeout=180)
             parsed = _extract_json_block(raw)
             validated = EntityStandardizationBatch.model_validate(parsed)
 
@@ -185,34 +241,27 @@ Return ONLY a valid JSON object with key "mappings" containing a list of objects
                 if orig in by_orig:
                     item = by_orig[orig]
                     cleaned = item.cleaned_value.strip() or orig.strip()
-                    results.append(
-                        EntityStandardizationItem(
-                            original_value=orig,
-                            cleaned_value=cleaned,
-                            reason=item.reason.strip() or "Standardized by local LLM",
-                        )
-                    )
+                    reason = item.reason.strip() or "Standardized by local LLM"
                 else:
-                    results.append(
-                        EntityStandardizationItem(
-                            original_value=orig,
-                            cleaned_value=orig.strip(),
-                            reason="Retained original (omitted in batch response)",
-                        )
-                    )
+                    cleaned = re.sub(r"\s+", " ", orig.strip())
+                    reason = "Retained canonical name"
+                results_by_orig[orig] = EntityStandardizationItem(
+                    original_value=orig,
+                    cleaned_value=cleaned,
+                    reason=reason,
+                )
+                cache[orig] = {"cleaned_value": cleaned, "reason": reason}
         except Exception:
-            # Deterministic fallback for the batch if Ollama times out or returns malformed JSON
             for orig in batch:
                 cleaned = re.sub(r"\s+", " ", orig.strip())
-                results.append(
-                    EntityStandardizationItem(
-                        original_value=orig,
-                        cleaned_value=cleaned,
-                        reason="Deterministic whitespace normalization fallback",
-                    )
+                results_by_orig[orig] = EntityStandardizationItem(
+                    original_value=orig,
+                    cleaned_value=cleaned,
+                    reason="Deterministic whitespace normalization fallback",
                 )
 
-    return results
+    _save_entity_cache(cache)
+    return [results_by_orig[orig] for orig in unique_entities]
 
 
 def generate_executive_summary(
@@ -242,7 +291,7 @@ Write a clear, concise Markdown report titled "# Executive Data Governance & Ana
 4. Strategic Recommendations & Anomaly Watchouts"""
 
     try:
-        return _ollama_generate(prompt, model=model, base_url=base_url, json_mode=False, temperature=0.2, num_predict=450, timeout=180)
+        return _ollama_generate(prompt, model=model, base_url=base_url, json_mode=False, temperature=0.2, num_predict=280, timeout=120)
     except Exception as exc:
         return (
             "# Executive Data Governance & Analytics Summary\n\n"
