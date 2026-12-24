@@ -121,8 +121,8 @@ def main() -> None:
     c3.metric("Avg Margin %", f"{avg_margin:.2f}%")
     c4.metric("Flagged Anomalies", f"{int(filtered['is_anomaly'].sum()):,} / {len(filtered):,}")
 
-    tab_dash, tab_audit, tab_summary, tab_data = st.tabs(
-        ["📊 Live Analytics", "🧾 AI Audit Log", "📝 Executive Summary", "🗄️ Clean Records"]
+    tab_dash, tab_preview, tab_audit, tab_summary, tab_data = st.tabs(
+        ["📊 Live Analytics", "🖼️ Dashboard Preview", "🧾 AI Audit Log", "📝 Executive Summary", "🗄️ Clean Records"]
     )
 
     with tab_dash:
@@ -170,6 +170,29 @@ def main() -> None:
             title="Segment Record & Anomaly Breakdown",
         )
         st.plotly_chart(fig_seg, use_container_width=True)
+
+    with tab_preview:
+        st.subheader("Automated 4-Panel Executive Dashboard Preview")
+        preview_path = Path("outputs/dashboard_preview.png")
+        html_path = Path("outputs/dashboard.html")
+        if preview_path.exists():
+            st.image(str(preview_path), use_container_width=True)
+            dl1, dl2 = st.columns(2)
+            dl1.download_button(
+                "⬇️ Download PNG Preview",
+                data=preview_path.read_bytes(),
+                file_name="dashboard_preview.png",
+                mime="image/png",
+            )
+            if html_path.exists():
+                dl2.download_button(
+                    "⬇️ Download Interactive HTML",
+                    data=html_path.read_bytes(),
+                    file_name="dashboard.html",
+                    mime="text/html",
+                )
+        else:
+            st.warning("`outputs/dashboard_preview.png` not found. Run the pipeline to generate it.")
 
     with tab_audit:
         st.subheader("AI Governance Audit Trail (`ai_audit_log`)")
