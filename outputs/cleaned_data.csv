@@ -61,10 +61,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 60,2022-06-18,Aviva,SMB,30.0,3.3,3.3,11.0,False
 61,2022-06-18,Aviva,SMB,48.48,16.362,16.362,33.75,False
 62,2022-06-18,Aviva,SMB,1.68,0.84,0.84,50.0,False
-63,2021-11-24,Mondelez International,SMB,13.98,6.1512,6.1512,44.0,False
-64,2021-11-24,Mondelez International,SMB,25.824,9.3612,9.3612,36.25,False
-65,2021-11-24,Mondelez International,SMB,146.73,68.9631,68.9631,47.0,False
-66,2021-11-24,Mondelez International,SMB,79.76,22.3328,22.3328,27.999999999999996,False
+63,2021-11-24,Mondelez,SMB,13.98,6.1512,6.1512,44.0,False
+64,2021-11-24,Mondelez,SMB,25.824,9.3612,9.3612,36.25,False
+65,2021-11-24,Mondelez,SMB,146.73,68.9631,68.9631,47.0,False
+66,2021-11-24,Mondelez,SMB,79.76,22.3328,22.3328,27.999999999999996,False
 67,2021-04-30,Abbott Laboratories,Enterprise,213.115,-15.2225,-15.2225,-7.142857142857142,True
 68,2020-12-05,Morgan Stanley,Strategic,1113.024,111.3024,111.3024,10.000000000000002,True
 69,2020-12-05,Morgan Stanley,Strategic,167.968,62.988,62.988,37.5,False
@@ -161,7 +161,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 160,2022-11-21,Daimler,SMB,944.93,236.2325,236.2325,25.0,True
 161,2022-05-12,J.P. Morgan Chase,SMB,5.98,2.691,2.691,44.99999999999999,False
 162,2021-12-28,Kroger,SMB,54.384,1.3596,1.3596,2.5,False
-163,2022-11-17,Mondelez International,SMB,28.4,13.348,13.348,47.0,False
+163,2022-11-17,Mondelez,SMB,28.4,13.348,13.348,47.0,False
 164,2022-11-08,Volkswagen,SMB,27.68,9.688,9.688,35.0,False
 165,2020-09-08,Nissan Motor,SMB,9.936,2.7324,2.7324,27.500000000000004,False
 166,2020-09-08,Nissan Motor,SMB,8159.952,-1359.992,-1359.992,-16.666666666666664,True
@@ -393,7 +393,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 392,2020-09-21,UnitedHealth Group,SMB,246.384,27.7182,27.7182,11.25,False
 393,2020-09-21,UnitedHealth Group,SMB,1799.97,701.9883,701.9883,38.99999999999999,True
 394,2020-06-07,Mitsubishi,Strategic,12.462,-20.5623,-20.5623,-165.0,True
-395,2023-07-01,ExxonMobil,Enterprise,75.792,25.5798,25.5798,33.75,False
+395,2023-07-01,Exxon Mobil,Enterprise,75.792,25.5798,25.5798,33.75,False
 396,2023-10-18,American Express,Strategic,49.96,9.4924,9.4924,19.0,False
 397,2023-10-18,American Express,Strategic,12.96,6.2208,6.2208,47.99999999999999,False
 398,2021-10-31,Pfizer,Enterprise,70.12,21.036,21.036,30.0,False
@@ -446,12 +446,12 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 445,2022-09-06,Toyota Motor,SMB,242.94,29.1528,29.1528,12.0,False
 446,2022-09-06,Toyota Motor,SMB,22.05,10.584,10.584,48.0,False
 447,2023-03-21,Nissan Motor,SMB,2.91,1.3677,1.3677,47.0,False
-448,2022-04-02,Mondelez International,SMB,59.52,15.4752,15.4752,25.999999999999996,False
-449,2022-04-02,Mondelez International,SMB,161.94,9.7164,9.7164,6.000000000000001,False
-450,2022-04-02,Mondelez International,SMB,263.88,71.2476,71.2476,27.0,False
-451,2022-04-02,Mondelez International,SMB,30.48,7.9248,7.9248,26.0,False
-452,2022-04-02,Mondelez International,SMB,9.84,2.8536,2.8536,29.000000000000004,False
-453,2022-04-02,Mondelez International,SMB,35.12,9.1312,9.1312,26.0,False
+448,2022-04-02,Mondelez,SMB,59.52,15.4752,15.4752,25.999999999999996,False
+449,2022-04-02,Mondelez,SMB,161.94,9.7164,9.7164,6.000000000000001,False
+450,2022-04-02,Mondelez,SMB,263.88,71.2476,71.2476,27.0,False
+451,2022-04-02,Mondelez,SMB,30.48,7.9248,7.9248,26.0,False
+452,2022-04-02,Mondelez,SMB,9.84,2.8536,2.8536,29.000000000000004,False
+453,2022-04-02,Mondelez,SMB,35.12,9.1312,9.1312,26.0,False
 454,2023-10-21,Verizon Communications,Strategic,284.364,-75.8304,-75.8304,-26.666666666666668,True
 455,2023-10-21,Verizon Communications,Strategic,665.408,66.5408,66.5408,10.0,False
 456,2022-12-14,Phillips 66,Strategic,63.88,24.9132,24.9132,38.99999999999999,False
@@ -466,7 +466,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 465,2022-04-23,Itochu,Enterprise,28.485,-20.889,-20.889,-73.33333333333333,True
 466,2022-04-23,Itochu,Enterprise,185.376,-34.758,-34.758,-18.75,True
 467,2022-04-23,Itochu,Enterprise,78.272,5.8704,5.8704,7.5,False
-468,2021-01-17,ExxonMobil,Enterprise,254.744,-312.0614,-312.0614,-122.49999999999999,True
+468,2021-01-17,Exxon Mobil,Enterprise,254.744,-312.0614,-312.0614,-122.49999999999999,True
 469,2023-04-01,Wells Fargo,Strategic,205.3328,-36.2352,-36.2352,-17.647058823529413,True
 470,2022-12-17,Goldman Sachs Group,SMB,4.788,-7.9002,-7.9002,-165.0,True
 471,2021-12-20,General Motors,Strategic,55.48,26.6304,26.6304,48.00000000000001,False
@@ -675,10 +675,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 674,2023-12-06,CVS Health,SMB,61.44,16.5888,16.5888,27.0,False
 675,2023-12-06,CVS Health,SMB,38.9,17.505,17.505,45.0,False
 676,2023-12-06,CVS Health,SMB,99.39,40.7499,40.7499,41.0,False
-677,2023-03-19,News Corp.,SMB,2.688,-7.392,-7.392,-275.0,True
-678,2023-03-19,News Corp.,SMB,27.816,4.5201,4.5201,16.25,False
-679,2023-03-19,News Corp.,SMB,82.524,-41.262,-41.262,-50.0,True
-680,2023-03-19,News Corp.,SMB,182.994,-320.2395,-320.2395,-175.00000000000003,True
+677,2023-03-19,News Corp,SMB,2.688,-7.392,-7.392,-275.0,True
+678,2023-03-19,News Corp,SMB,27.816,4.5201,4.5201,16.25,False
+679,2023-03-19,News Corp,SMB,82.524,-41.262,-41.262,-50.0,True
+680,2023-03-19,News Corp,SMB,182.994,-320.2395,-320.2395,-175.00000000000003,True
 681,2022-11-20,Bank of America,SMB,14.352,4.6644,4.6644,32.49999999999999,False
 682,2022-11-20,Bank of America,SMB,64.96,2.5984,2.5984,4.0,False
 683,2022-11-20,Bank of America,SMB,68.6,18.522,18.522,27.0,False
@@ -867,7 +867,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 866,2020-01-11,Airbus,Strategic,2.89,1.3583,1.3583,47.0,False
 867,2020-01-11,Airbus,Strategic,51.94,21.2954,21.2954,41.0,False
 868,2022-09-30,Marathon Petroleum,Strategic,15.936,5.1792,5.1792,32.5,False
-869,2020-04-06,News Corp.,Strategic,44.91,-35.928,-35.928,-80.0,True
+869,2020-04-06,News Corp,Strategic,44.91,-35.928,-35.928,-80.0,True
 870,2022-09-04,AT&T,Enterprise,1141.47,-760.98,-760.98,-66.66666666666666,True
 871,2022-09-04,AT&T,Enterprise,280.782,-46.797,-46.797,-16.666666666666664,True
 872,2021-10-19,Intel,SMB,34.44,17.22,17.22,50.0,False
@@ -952,8 +952,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 951,2023-11-29,Lowes,Enterprise,15.552,5.4432,5.4432,35.0,False
 952,2023-11-29,Lowes,Enterprise,25.344,7.92,7.92,31.25,False
 953,2023-04-04,Costco Wholesale,SMB,25.472,7.6416,7.6416,30.0,False
-954,2023-12-29,Mondelez International,SMB,27.168,2.7168,2.7168,10.0,False
-955,2023-12-29,Mondelez International,SMB,78.8528,-11.596,-11.596,-14.705882352941178,True
+954,2023-12-29,Mondelez,SMB,27.168,2.7168,2.7168,10.0,False
+955,2023-12-29,Mondelez,SMB,78.8528,-11.596,-11.596,-14.705882352941178,True
 956,2023-12-01,Ford Motor,SMB,173.8,43.45,43.45,25.0,False
 957,2023-05-16,AmerisourceBergen,SMB,29.592,2.5893,2.5893,8.75,False
 958,2023-05-16,AmerisourceBergen,SMB,4.752,-3.168,-3.168,-66.66666666666667,True
@@ -1005,8 +1005,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1004,2021-07-31,Engie,SMB,19.44,9.3312,9.3312,48.00000000000001,False
 1005,2021-08-27,Carrefour,SMB,484.65,92.0835,92.0835,19.0,False
 1006,2021-11-13,Lowes,SMB,115.296,40.3536,40.3536,35.0,False
-1007,2021-11-06,News Corp.,SMB,7.08,2.478,2.478,35.0,False
-1008,2021-11-06,News Corp.,SMB,4.401,-3.5208,-3.5208,-80.0,True
+1007,2021-11-06,News Corp,SMB,7.08,2.478,2.478,35.0,False
+1008,2021-11-06,News Corp,SMB,4.401,-3.5208,-3.5208,-80.0,True
 1009,2023-12-27,Pfizer,SMB,44.75,20.585,20.585,46.0,False
 1010,2023-08-02,Home Depot,SMB,95.984,5.999,5.999,6.25,False
 1011,2020-11-24,ConocoPhillips,SMB,151.72,27.3096,27.3096,18.0,False
@@ -1132,8 +1132,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1131,2022-04-13,Amazon,SMB,40.99,20.0851,20.0851,49.0,False
 1132,2022-04-13,Amazon,SMB,63.9,28.755,28.755,45.0,False
 1133,2022-12-07,Gazprom,Strategic,19.44,9.3312,9.3312,48.00000000000001,False
-1134,2022-06-06,ExxonMobil,Enterprise,124.608,-23.364,-23.364,-18.75,True
-1135,2022-06-06,ExxonMobil,Enterprise,7.56,2.646,2.646,35.0,False
+1134,2022-06-06,Exxon Mobil,Enterprise,124.608,-23.364,-23.364,-18.75,True
+1135,2022-06-06,Exxon Mobil,Enterprise,7.56,2.646,2.646,35.0,False
 1136,2022-12-12,Alphabet,SMB,85.224,7.4571,7.4571,8.75,False
 1137,2022-11-13,CVS Health,Strategic,287.52,129.384,129.384,44.99999999999999,False
 1138,2022-11-13,CVS Health,Strategic,37.68,10.5504,10.5504,27.999999999999996,False
@@ -1327,7 +1327,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1326,2020-05-27,Johnson & Johnson,SMB,17.46,-30.555,-30.555,-175.0,True
 1327,2021-06-14,FedEx,Enterprise,51.072,5.1072,5.1072,10.0,False
 1328,2022-03-31,BMW,Strategic,11.34,5.5566,5.5566,49.00000000000001,False
-1329,2023-10-16,News Corp.,Enterprise,87.92,26.376,26.376,30.0,False
+1329,2023-10-16,News Corp,Enterprise,87.92,26.376,26.376,30.0,False
 1330,2022-05-24,Huawei,SMB,37.05,16.302,16.302,44.0,False
 1331,2023-06-03,Royal Dutch Shell,Enterprise,2.97,-0.6435,-0.6435,-21.666666666666664,True
 1332,2023-06-03,Royal Dutch Shell,Enterprise,27.44,2.401,2.401,8.75,False
@@ -1349,7 +1349,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1348,2020-03-17,Anthem,SMB,19.68,5.7072,5.7072,29.000000000000004,False
 1349,2020-03-17,Anthem,SMB,53.4,25.098,25.098,47.0,False
 1350,2020-03-17,Anthem,SMB,35.88,17.2224,17.2224,48.0,False
-1351,2020-10-03,Mondelez International,SMB,258.279,-70.1043,-70.1043,-27.142857142857142,True
+1351,2020-10-03,Mondelez,SMB,258.279,-70.1043,-70.1043,-27.142857142857142,True
 1352,2022-03-29,Caterpillar,Strategic,31.4,7.85,7.85,25.0,False
 1353,2023-05-05,Sysco,Strategic,183.96,20.6955,20.6955,11.249999999999998,False
 1354,2023-05-05,Sysco,Strategic,17.61,8.4528,8.4528,48.0,False
@@ -1371,8 +1371,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1370,2021-12-24,Nissan Motor,SMB,590.058,-786.744,-786.744,-133.33333333333334,True
 1371,2021-12-24,Nissan Motor,SMB,14.04,1.5795,1.5795,11.25,False
 1372,2023-03-08,China National Petroleum,Enterprise,49.08,4.908,4.908,10.0,False
-1373,2020-04-01,Mondelez International,SMB,29.6,14.8,14.8,50.0,False
-1374,2020-04-01,Mondelez International,SMB,17.088,5.5536,5.5536,32.5,False
+1373,2020-04-01,Mondelez,SMB,29.6,14.8,14.8,50.0,False
+1374,2020-04-01,Mondelez,SMB,17.088,5.5536,5.5536,32.5,False
 1375,2021-09-14,Procter & Gamble,SMB,912.75,118.6575,118.6575,13.0,True
 1376,2020-08-04,United Parcel Service,SMB,1089.75,305.13,305.13,27.999999999999996,True
 1377,2020-08-04,United Parcel Service,SMB,447.84,219.4416,219.4416,49.0,False
@@ -1485,18 +1485,18 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1484,2023-08-26,Itochu,SMB,3.424,1.07,1.07,31.25,False
 1485,2022-10-15,Allstate,Strategic,177.0,30.09,30.09,17.0,False
 1486,2020-11-27,Ford Motor,SMB,3.76,1.316,1.316,35.0,False
-1487,2021-11-03,News Corp.,Enterprise,1212.848,106.1242,106.1242,8.75,True
-1488,2021-11-03,News Corp.,Enterprise,89.97,37.7874,37.7874,42.0,False
-1489,2021-11-03,News Corp.,Enterprise,42.6,16.614,16.614,39.0,False
+1487,2021-11-03,News Corp,Enterprise,1212.848,106.1242,106.1242,8.75,True
+1488,2021-11-03,News Corp,Enterprise,89.97,37.7874,37.7874,42.0,False
+1489,2021-11-03,News Corp,Enterprise,42.6,16.614,16.614,39.0,False
 1490,2020-11-29,Walt Disney,SMB,5.04,1.764,1.764,35.0,False
 1491,2023-05-01,Petrobras,Strategic,62.96,28.332,28.332,45.0,False
 1492,2023-11-25,Phillips 66,Strategic,5.88,2.8812,2.8812,49.00000000000001,False
 1493,2023-11-25,Phillips 66,Strategic,977.292,173.7408,173.7408,17.77777777777778,True
 1494,2023-10-31,PepsiCo,Strategic,9.64,3.6632,3.6632,37.99999999999999,False
 1495,2020-12-17,J.P. Morgan Chase,SMB,40.05,11.214,11.214,28.000000000000004,False
-1496,2023-09-05,ExxonMobil,SMB,10.192,3.185,3.185,31.25,False
-1497,2023-09-05,ExxonMobil,SMB,16.784,-0.2098,-0.2098,-1.25,True
-1498,2023-09-05,ExxonMobil,SMB,13.12,3.772,3.772,28.749999999999996,False
+1496,2023-09-05,Exxon Mobil,SMB,10.192,3.185,3.185,31.25,False
+1497,2023-09-05,Exxon Mobil,SMB,16.784,-0.2098,-0.2098,-1.25,True
+1498,2023-09-05,Exxon Mobil,SMB,13.12,3.772,3.772,28.749999999999996,False
 1499,2022-10-18,HonHai Precision Industry,Enterprise,18.16,6.583,6.583,36.25,False
 1500,2023-11-13,Volkswagen,SMB,16.056,5.8203,5.8203,36.24999999999999,False
 1501,2023-11-13,Volkswagen,SMB,223.056,69.705,69.705,31.25,False
@@ -1551,7 +1551,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1550,2020-07-06,Prudential Financial,SMB,559.992,174.9975,174.9975,31.25,False
 1551,2023-11-14,Royal Dutch Shell,Enterprise,9.324,-24.7086,-24.7086,-265.0,True
 1552,2022-06-18,Allianz,SMB,111.96,54.8604,54.8604,49.0,False
-1553,2020-05-03,ExxonMobil,Enterprise,21.56,10.3488,10.3488,48.00000000000001,False
+1553,2020-05-03,Exxon Mobil,Enterprise,21.56,10.3488,10.3488,48.00000000000001,False
 1554,2023-10-17,Huawei,SMB,124.75,57.385,57.385,46.0,False
 1555,2021-02-06,Tyson Foods,Strategic,5.28,1.5312,1.5312,28.999999999999996,False
 1556,2023-09-05,Lukoil,SMB,91.96,39.5428,39.5428,43.00000000000001,False
@@ -1757,7 +1757,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1756,2021-12-08,Phillips 66,Enterprise,360.712,130.7581,130.7581,36.25000000000001,False
 1757,2021-12-08,Phillips 66,Enterprise,1718.4,150.36,150.36,8.75,True
 1758,2021-07-13,Ford Motor,Enterprise,41.568,-66.5088,-66.5088,-160.0,True
-1759,2020-05-11,News Corp.,SMB,46.864,7.6154,7.6154,16.25,False
+1759,2020-05-11,News Corp,SMB,46.864,7.6154,7.6154,16.25,False
 1760,2020-01-06,Mitsubishi,SMB,19.536,4.884,4.884,25.0,False
 1761,2021-09-05,BMW,SMB,411.332,-4.8392,-4.8392,-1.1764705882352942,True
 1762,2021-09-05,BMW,SMB,28.752,9.7038,9.7038,33.75,False
@@ -1797,7 +1797,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1796,2023-08-28,Kroger,Enterprise,63.84,16.5984,16.5984,26.0,False
 1797,2023-08-28,Kroger,Enterprise,347.97,100.9113,100.9113,28.999999999999996,False
 1798,2023-08-28,Kroger,Enterprise,37.008,11.565,11.565,31.249999999999993,False
-1799,2022-07-08,News Corp.,SMB,215.65,73.321,73.321,34.0,False
+1799,2022-07-08,News Corp,SMB,215.65,73.321,73.321,34.0,False
 1800,2022-08-09,BMW,SMB,11.168,3.6296,3.6296,32.5,False
 1801,2022-08-09,BMW,SMB,53.952,17.5344,17.5344,32.50000000000001,False
 1802,2022-11-14,Walt Disney,Enterprise,4.18,1.5048,1.5048,36.0,False
@@ -1834,7 +1834,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1833,2021-11-05,Walgreens,Strategic,207.0,25.875,25.875,12.5,False
 1834,2023-08-02,Caterpillar,Strategic,1439.982,-263.9967,-263.9967,-18.333333333333332,True
 1835,2023-08-02,Caterpillar,Strategic,36.288,12.7008,12.7008,35.0,False
-1836,2020-06-21,News Corp.,SMB,21.4,6.206,6.206,29.000000000000004,False
+1836,2020-06-21,News Corp,SMB,21.4,6.206,6.206,29.000000000000004,False
 1837,2023-02-20,Trafigura Group,Strategic,1245.86,361.2994,361.2994,29.000000000000004,True
 1838,2020-08-01,Comcast,Strategic,17.544,5.9211,5.9211,33.75,False
 1839,2020-08-01,Comcast,Strategic,44.128,12.1352,12.1352,27.499999999999996,False
@@ -1892,7 +1892,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 1891,2020-03-14,AT&T,Strategic,10.56,4.752,4.752,44.99999999999999,False
 1892,2020-03-14,AT&T,Strategic,3.38,1.2506,1.2506,37.0,False
 1893,2023-12-23,UnitedHealth Group,SMB,7.824,2.934,2.934,37.50000000000001,False
-1894,2022-11-25,News Corp.,SMB,24.784,7.745,7.745,31.25,False
+1894,2022-11-25,News Corp,SMB,24.784,7.745,7.745,31.25,False
 1895,2023-12-03,Morgan Stanley,SMB,34.65,10.395,10.395,30.0,False
 1896,2021-12-31,ConocoPhillips,SMB,487.984,152.495,152.495,31.25,False
 1897,2023-10-04,Allstate,SMB,1793.98,843.1706,843.1706,47.0,True
@@ -2027,10 +2027,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2026,2021-03-13,Safeway,SMB,141.96,39.7488,39.7488,28.000000000000004,False
 2027,2022-09-09,BMW,Enterprise,33.024,11.5584,11.5584,35.0,False
 2028,2022-09-09,BMW,Enterprise,67.136,23.4976,23.4976,35.0,False
-2029,2021-11-26,News Corp.,Strategic,14.73,6.9231,6.9231,47.0,False
-2030,2021-11-26,News Corp.,Strategic,104.9,25.176,25.176,23.999999999999996,False
-2031,2021-11-26,News Corp.,Strategic,61.04,30.52,30.52,50.0,False
-2032,2021-11-26,News Corp.,Strategic,10.95,5.1465,5.1465,47.0,False
+2029,2021-11-26,News Corp,Strategic,14.73,6.9231,6.9231,47.0,False
+2030,2021-11-26,News Corp,Strategic,104.9,25.176,25.176,23.999999999999996,False
+2031,2021-11-26,News Corp,Strategic,61.04,30.52,30.52,50.0,False
+2032,2021-11-26,News Corp,Strategic,10.95,5.1465,5.1465,47.0,False
 2033,2022-12-10,Walgreens,Strategic,9.392,3.2872,3.2872,35.0,False
 2034,2022-12-10,Walgreens,Strategic,9.328,0.8162,0.8162,8.75,False
 2035,2023-09-26,Johnson & Johnson,SMB,8.26,3.8822,3.8822,47.0,False
@@ -2089,16 +2089,16 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2088,2022-06-24,Microsoft,SMB,146.73,68.9631,68.9631,47.0,False
 2089,2022-06-24,Microsoft,SMB,3.96,1.4652,1.4652,37.0,False
 2090,2021-10-26,Petrobras,Strategic,5.76,2.6496,2.6496,46.0,False
-2091,2023-07-16,Mondelez International,SMB,26.55,13.0095,13.0095,48.99999999999999,False
-2092,2023-07-16,Mondelez International,SMB,310.443,-48.7839,-48.7839,-15.714285714285717,True
+2091,2023-07-16,Mondelez,SMB,26.55,13.0095,13.0095,48.99999999999999,False
+2092,2023-07-16,Mondelez,SMB,310.443,-48.7839,-48.7839,-15.714285714285717,True
 2093,2020-11-17,HonHai Precision Industry,Enterprise,479.9,81.583,81.583,17.0,False
 2094,2021-04-13,Amazon,SMB,12.88,0.3864,0.3864,3.0,False
 2095,2021-11-25,Costco Wholesale,SMB,13.12,1.476,1.476,11.25,False
 2096,2022-05-16,Banco Santander,Enterprise,511.84,240.5648,240.5648,47.0,False
 2097,2022-05-16,Banco Santander,Enterprise,91.96,25.7488,25.7488,28.000000000000004,False
 2098,2022-05-16,Banco Santander,Enterprise,8.34,2.1684,2.1684,26.0,False
-2099,2023-09-08,Mondelez International,SMB,37.68,2.355,2.355,6.25,False
-2100,2023-09-08,Mondelez International,SMB,279.944,80.4839,80.4839,28.749999999999996,False
+2099,2023-09-08,Mondelez,SMB,37.68,2.355,2.355,6.25,False
+2100,2023-09-08,Mondelez,SMB,279.944,80.4839,80.4839,28.749999999999996,False
 2101,2020-03-10,Ford Motor,SMB,636.408,-15.9102,-15.9102,-2.5,True
 2102,2020-03-10,Ford Motor,SMB,83.168,9.3564,9.3564,11.25,False
 2103,2020-07-18,Ford Motor,Enterprise,259.136,-25.9136,-25.9136,-10.0,True
@@ -2167,9 +2167,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2166,2022-10-14,AmerisourceBergen,SMB,139.92,-150.414,-150.414,-107.5,True
 2167,2022-10-14,AmerisourceBergen,SMB,15.872,1.1904,1.1904,7.5,False
 2168,2022-10-14,AmerisourceBergen,SMB,6.286,-11.0005,-11.0005,-175.00000000000003,True
-2169,2023-01-28,Mondelez International,SMB,14.016,1.752,1.752,12.5,False
-2170,2023-01-28,Mondelez International,SMB,71.976,-8.997,-8.997,-12.5,True
-2171,2023-01-28,Mondelez International,SMB,107.982,-26.9955,-26.9955,-25.0,True
+2169,2023-01-28,Mondelez,SMB,14.016,1.752,1.752,12.5,False
+2170,2023-01-28,Mondelez,SMB,71.976,-8.997,-8.997,-12.5,True
+2171,2023-01-28,Mondelez,SMB,107.982,-26.9955,-26.9955,-25.0,True
 2172,2023-11-20,Pemex,Strategic,305.312,-8.7232,-8.7232,-2.857142857142857,True
 2173,2020-08-01,Allianz,SMB,19.752,6.9132,6.9132,35.0,False
 2174,2022-07-31,Prudential Financial,Enterprise,9.264,-13.896,-13.896,-150.00000000000003,True
@@ -2205,8 +2205,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2204,2021-09-06,Citigroup,Enterprise,191.82,74.8098,74.8098,39.0,False
 2205,2021-06-29,Aetna,SMB,20.104,1.7591,1.7591,8.75,False
 2206,2022-09-11,Airbus,Enterprise,67.56,8.445,8.445,12.5,False
-2207,2020-07-14,ExxonMobil,Enterprise,29.932,-46.3946,-46.3946,-155.0,True
-2208,2020-07-14,ExxonMobil,Enterprise,38.272,3.8272,3.8272,10.0,False
+2207,2020-07-14,Exxon Mobil,Enterprise,29.932,-46.3946,-46.3946,-155.0,True
+2208,2020-07-14,Exxon Mobil,Enterprise,38.272,3.8272,3.8272,10.0,False
 2209,2021-08-22,Walgreens,Enterprise,16.52,7.5992,7.5992,46.0,False
 2210,2020-11-14,Panasonic,SMB,832.93,233.2204,233.2204,28.000000000000004,True
 2211,2020-11-14,Panasonic,SMB,43.8,21.024,21.024,48.00000000000001,False
@@ -2231,7 +2231,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2230,2020-03-31,Chevron,SMB,673.568,252.588,252.588,37.5,False
 2231,2020-03-31,Chevron,SMB,52.98,14.8344,14.8344,28.000000000000004,False
 2232,2023-06-27,Trafigura Group,SMB,526.45,31.587,31.587,6.0,False
-2233,2023-07-10,Mondelez International,SMB,228.92,14.3075,14.3075,6.25,False
+2233,2023-07-10,Mondelez,SMB,228.92,14.3075,14.3075,6.25,False
 2234,2021-12-14,Bank of America,SMB,319.968,35.9964,35.9964,11.25,False
 2235,2023-12-06,Samsung Electronics,Strategic,205.03,67.6599,67.6599,32.99999999999999,False
 2236,2021-09-15,Johnson & Johnson,SMB,190.86,11.4516,11.4516,5.999999999999999,False
@@ -2509,7 +2509,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2508,2021-07-02,AT&T,SMB,32.784,-85.2384,-85.2384,-260.0,True
 2509,2023-03-03,Petrobras,Strategic,196.776,14.7582,14.7582,7.5,False
 2510,2023-03-03,Petrobras,Strategic,479.94,52.7934,52.7934,11.0,False
-2511,2022-11-19,ExxonMobil,Enterprise,1117.92,55.896,55.896,5.0,True
+2511,2022-11-19,Exxon Mobil,Enterprise,1117.92,55.896,55.896,5.0,True
 2512,2021-04-18,AT&T,SMB,106.5,41.535,41.535,38.99999999999999,False
 2513,2023-12-03,Volkswagen,Enterprise,45.66,-33.484,-33.484,-73.33333333333334,True
 2514,2022-11-12,American Express,Strategic,95.968,1.1996,1.1996,1.25,False
@@ -2604,7 +2604,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2603,2022-06-05,Itochu,SMB,1349.85,364.4595,364.4595,27.0,True
 2604,2022-06-05,Itochu,SMB,136.784,5.1294,5.1294,3.7500000000000004,False
 2605,2022-06-05,Itochu,SMB,61.12,20.7808,20.7808,34.0,False
-2606,2020-12-16,Mondelez International,Strategic,1.167,-0.8558,-0.8558,-73.33333333333333,True
+2606,2020-12-16,Mondelez,Strategic,1.167,-0.8558,-0.8558,-73.33333333333333,True
 2607,2022-03-05,China National Petroleum,Enterprise,16.99,4.9271,4.9271,29.000000000000004,False
 2608,2020-11-25,Walt Disney,Strategic,24.672,0.0,0.0,0.0,False
 2609,2020-11-25,Walt Disney,Strategic,2.52,0.882,0.882,35.0,False
@@ -2630,9 +2630,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2629,2023-11-14,HonHai Precision Industry,Strategic,652.995,-935.9595,-935.9595,-143.33333333333334,True
 2630,2023-11-14,HonHai Precision Industry,Strategic,11.22,-7.48,-7.48,-66.66666666666666,True
 2631,2021-09-10,Lukoil,SMB,14.94,7.0218,7.0218,47.0,False
-2632,2023-05-16,Mondelez International,SMB,39.96,17.1828,17.1828,43.0,False
-2633,2023-05-16,Mondelez International,SMB,42.624,4.2624,4.2624,10.0,False
-2634,2023-05-16,Mondelez International,SMB,220.96,24.858,24.858,11.25,False
+2632,2023-05-16,Mondelez,SMB,39.96,17.1828,17.1828,43.0,False
+2633,2023-05-16,Mondelez,SMB,42.624,4.2624,4.2624,10.0,False
+2634,2023-05-16,Mondelez,SMB,220.96,24.858,24.858,11.25,False
 2635,2021-07-05,Comcast,Strategic,4.928,0.7392,0.7392,15.0,False
 2636,2021-07-05,Comcast,Strategic,7.23,-5.784,-5.784,-80.0,True
 2637,2021-08-15,Berkshire Hathaway,Strategic,323.1,61.389,61.389,19.0,False
@@ -2741,7 +2741,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2740,2023-04-17,Sprint Nextel,Strategic,477.24,9.5448,9.5448,2.0,False
 2741,2023-04-17,Sprint Nextel,Strategic,25.98,1.5588,1.5588,6.0,False
 2742,2022-02-25,Berkshire Hathaway,SMB,46.72,17.52,17.52,37.5,False
-2743,2020-11-04,ExxonMobil,SMB,35.34,13.4292,13.4292,37.99999999999999,False
+2743,2020-11-04,Exxon Mobil,SMB,35.34,13.4292,13.4292,37.99999999999999,False
 2744,2021-06-20,Tyson Foods,Strategic,257.64,100.4796,100.4796,39.0,False
 2745,2021-06-20,Tyson Foods,Strategic,125.976,47.241,47.241,37.5,False
 2746,2023-08-08,Enel,SMB,79.992,21.9978,21.9978,27.500000000000004,False
@@ -2792,10 +2792,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2791,2020-09-21,Volkswagen,Strategic,25.96,7.5284,7.5284,28.999999999999996,False
 2792,2020-09-21,Volkswagen,Strategic,36.27,10.881,10.881,30.0,False
 2793,2020-09-21,Volkswagen,Strategic,6.48,3.1104,3.1104,47.99999999999999,False
-2794,2020-04-12,Mondelez International,Strategic,1075.088,94.0702,94.0702,8.75,True
-2795,2020-04-12,Mondelez International,Strategic,438.368,38.3572,38.3572,8.75,False
-2796,2020-04-12,Mondelez International,Strategic,18.088,6.5569,6.5569,36.25,False
-2797,2020-04-12,Mondelez International,Strategic,308.499,-18.147,-18.147,-5.88235294117647,True
+2794,2020-04-12,Mondelez,Strategic,1075.088,94.0702,94.0702,8.75,True
+2795,2020-04-12,Mondelez,Strategic,438.368,38.3572,38.3572,8.75,False
+2796,2020-04-12,Mondelez,Strategic,18.088,6.5569,6.5569,36.25,False
+2797,2020-04-12,Mondelez,Strategic,308.499,-18.147,-18.147,-5.88235294117647,True
 2798,2023-10-21,Allianz,SMB,13.36,4.1416,4.1416,31.000000000000007,False
 2799,2023-10-21,Allianz,SMB,39.96,18.7812,18.7812,47.0,False
 2800,2023-10-21,Allianz,SMB,145.85,70.008,70.008,48.0,False
@@ -2854,7 +2854,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2853,2022-03-20,Comcast,SMB,14.98,6.8908,6.8908,46.0,False
 2854,2022-03-20,Comcast,SMB,20.32,6.9088,6.9088,34.0,False
 2855,2023-08-21,Pfizer,Strategic,40.29,10.4754,10.4754,26.0,False
-2856,2023-07-26,Mondelez International,SMB,20.23,9.5081,9.5081,47.0,False
+2856,2023-07-26,Mondelez,SMB,20.23,9.5081,9.5081,47.0,False
 2857,2022-08-27,Ford Motor,Strategic,1603.136,100.196,100.196,6.25,True
 2858,2022-08-16,BMW,SMB,225.296,22.5296,22.5296,10.0,False
 2859,2023-05-20,Apple,SMB,67.8,4.068,4.068,6.0,False
@@ -2895,7 +2895,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 2894,2023-10-24,Itochu,Strategic,26.4,11.88,11.88,45.00000000000001,False
 2895,2023-10-24,Itochu,Strategic,69.08,29.0136,29.0136,42.00000000000001,False
 2896,2023-10-24,Itochu,Strategic,35.88,10.0464,10.0464,27.999999999999996,False
-2897,2020-03-30,Mondelez International,SMB,49.65,20.853,20.853,42.00000000000001,False
+2897,2020-03-30,Mondelez,SMB,49.65,20.853,20.853,42.00000000000001,False
 2898,2022-01-04,Aviva,Strategic,959.968,119.996,119.996,12.5,True
 2899,2021-04-26,Siemens,SMB,408.422,-5.8346,-5.8346,-1.4285714285714286,True
 2900,2021-09-12,Daimler,SMB,479.984,59.998,59.998,12.5,False
@@ -3001,7 +3001,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3000,2020-06-21,Sysco,SMB,206.991,-172.4925,-172.4925,-83.33333333333333,True
 3001,2020-06-21,Sysco,SMB,44.416,3.8864,3.8864,8.75,False
 3002,2020-06-21,Sysco,SMB,9.006,-7.2048,-7.2048,-80.0,True
-3003,2021-07-05,ExxonMobil,Enterprise,19.0,8.93,8.93,47.0,False
+3003,2021-07-05,Exxon Mobil,Enterprise,19.0,8.93,8.93,47.0,False
 3004,2023-12-17,Kroger,Enterprise,33.376,10.43,10.43,31.25,False
 3005,2022-09-09,AmerisourceBergen,Enterprise,207.48,62.244,62.244,30.0,False
 3006,2020-05-17,Nissan Motor,Enterprise,91.68,45.84,45.84,50.0,False
@@ -3105,7 +3105,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3104,2022-12-09,Sysco,Enterprise,12.957,-9.5018,-9.5018,-73.33333333333333,True
 3105,2023-03-24,Chevron,SMB,25.68,11.556,11.556,44.99999999999999,False
 3106,2022-07-26,Phillips 66,Strategic,15.712,5.6956,5.6956,36.25,False
-3107,2023-07-11,News Corp.,Enterprise,298.464,26.1156,26.1156,8.75,False
+3107,2023-07-11,News Corp,Enterprise,298.464,26.1156,26.1156,8.75,False
 3108,2022-07-18,Engie,SMB,21.93,10.0878,10.0878,46.0,False
 3109,2022-07-18,Engie,SMB,242.94,4.8588,4.8588,1.9999999999999998,False
 3110,2022-07-18,Engie,SMB,7.64,3.7436,3.7436,49.0,False
@@ -3141,8 +3141,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3140,2023-11-13,Prudential Financial,Enterprise,22.848,-17.7072,-17.7072,-77.5,True
 3141,2021-04-25,AmerisourceBergen,SMB,206.43,90.8292,90.8292,44.0,False
 3142,2020-12-12,Sony,Strategic,210.392,-336.6272,-336.6272,-160.0,True
-3143,2023-09-26,Mondelez International,SMB,119.96,35.988,35.988,30.0,False
-3144,2023-09-26,Mondelez International,SMB,10.608,0.9282,0.9282,8.75,False
+3143,2023-09-26,Mondelez,SMB,119.96,35.988,35.988,30.0,False
+3144,2023-09-26,Mondelez,SMB,10.608,0.9282,0.9282,8.75,False
 3145,2022-09-06,Valero Energy,Strategic,347.802,-24.843,-24.843,-7.142857142857142,True
 3146,2023-02-12,HSBC Holdings,Strategic,963.136,108.3528,108.3528,11.25,True
 3147,2023-02-12,HSBC Holdings,Strategic,88.776,7.7679,7.7679,8.75,False
@@ -3194,19 +3194,19 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3193,2023-06-05,Philip Morris International,Strategic,6.37,-9.555,-9.555,-150.0,True
 3194,2020-09-01,Comcast,SMB,3.648,-6.0192,-6.0192,-165.0,True
 3195,2020-09-01,Comcast,SMB,31.104,10.8864,10.8864,35.0,False
-3196,2022-08-09,News Corp.,Enterprise,23.34,0.2334,0.2334,1.0,False
+3196,2022-08-09,News Corp,Enterprise,23.34,0.2334,0.2334,1.0,False
 3197,2023-07-23,Humana,Strategic,29.97,14.0859,14.0859,47.0,False
 3198,2021-07-10,Siemens,SMB,3.366,-2.244,-2.244,-66.66666666666667,True
 3199,2020-12-01,Royal Dutch Shell,SMB,95.968,9.5968,9.5968,10.0,False
 3200,2023-12-19,Abbott Laboratories,Strategic,18.704,2.338,2.338,12.5,False
 3201,2020-05-18,J.P. Morgan Chase,SMB,149.232,3.7308,3.7308,2.5,False
 3202,2020-05-18,J.P. Morgan Chase,SMB,15.936,5.7768,5.7768,36.25,False
-3203,2020-11-10,Mondelez International,SMB,601.536,60.1536,60.1536,10.0,False
-3204,2020-11-10,Mondelez International,SMB,10.99,4.2861,4.2861,39.0,False
-3205,2020-11-10,Mondelez International,SMB,39.88,11.1664,11.1664,27.999999999999996,False
-3206,2020-11-10,Mondelez International,SMB,62.24,28.008,28.008,44.99999999999999,False
-3207,2020-11-10,Mondelez International,SMB,53.2,14.896,14.896,28.000000000000004,False
-3208,2020-11-10,Mondelez International,SMB,39.84,18.3264,18.3264,46.0,False
+3203,2020-11-10,Mondelez,SMB,601.536,60.1536,60.1536,10.0,False
+3204,2020-11-10,Mondelez,SMB,10.99,4.2861,4.2861,39.0,False
+3205,2020-11-10,Mondelez,SMB,39.88,11.1664,11.1664,27.999999999999996,False
+3206,2020-11-10,Mondelez,SMB,62.24,28.008,28.008,44.99999999999999,False
+3207,2020-11-10,Mondelez,SMB,53.2,14.896,14.896,28.000000000000004,False
+3208,2020-11-10,Mondelez,SMB,39.84,18.3264,18.3264,46.0,False
 3209,2022-01-09,Intel,Strategic,349.95,118.983,118.983,34.0,False
 3210,2022-01-09,Intel,Strategic,377.928,141.723,141.723,37.50000000000001,False
 3211,2023-09-23,State Farm Insurance,Strategic,13.392,5.022,5.022,37.50000000000001,False
@@ -3270,7 +3270,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3269,2020-05-22,Aetna,SMB,44.95,12.586,12.586,27.999999999999996,False
 3270,2020-07-15,Tyson Foods,Strategic,2.97,1.3068,1.3068,43.99999999999999,False
 3271,2020-07-15,Tyson Foods,Strategic,6.54,2.6814,2.6814,41.0,False
-3272,2021-12-27,Mondelez International,Strategic,7.92,3.4848,3.4848,44.0,False
+3272,2021-12-27,Mondelez,Strategic,7.92,3.4848,3.4848,44.0,False
 3273,2021-02-09,Aetna,SMB,203.92,22.941,22.941,11.25,False
 3274,2023-05-09,Costco Wholesale,Enterprise,3359.952,1049.985,1049.985,31.249999999999993,True
 3275,2023-11-03,Walgreens,Strategic,18.24,9.12,9.12,50.0,False
@@ -3290,11 +3290,11 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3289,2021-12-13,Cigna,SMB,29.2,9.855,9.855,33.75,False
 3290,2021-12-13,Cigna,SMB,248.85,27.3735,27.3735,11.0,False
 3291,2021-12-13,Cigna,SMB,36.24,15.2208,15.2208,42.0,False
-3292,2022-10-31,Mondelez International,SMB,11.68,3.504,3.504,30.0,False
+3292,2022-10-31,Mondelez,SMB,11.68,3.504,3.504,30.0,False
 3293,2020-12-26,Airbus,SMB,11.91,0.1191,0.1191,1.0,False
 3294,2020-12-26,Airbus,SMB,3.48,1.1136,1.1136,32.0,False
 3295,2020-08-15,Amazon,SMB,30.96,-52.632,-52.632,-170.0,True
-3296,2023-10-02,News Corp.,Enterprise,1704.89,767.2005,767.2005,45.0,True
+3296,2023-10-02,News Corp,Enterprise,1704.89,767.2005,767.2005,45.0,True
 3297,2021-05-23,McKesson,SMB,19.194,-12.796,-12.796,-66.66666666666666,True
 3298,2021-05-23,McKesson,SMB,121.792,13.7016,13.7016,11.249999999999998,False
 3299,2023-11-17,Walt Disney,Strategic,1919.976,215.9973,215.9973,11.249999999999998,True
@@ -3333,13 +3333,13 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3332,2023-12-15,Fannie Mae,Enterprise,227.976,28.497,28.497,12.5,False
 3333,2023-12-15,Fannie Mae,Enterprise,52.68,19.755,19.755,37.5,False
 3334,2023-12-15,Fannie Mae,Enterprise,2.032,-1.3208,-1.3208,-65.0,True
-3335,2023-08-22,Mondelez International,SMB,17.12,4.9648,4.9648,28.999999999999996,False
-3336,2023-08-22,Mondelez International,SMB,431.968,37.7972,37.7972,8.75,False
-3337,2023-08-22,Mondelez International,SMB,129.92,10.3936,10.3936,8.0,False
-3338,2023-08-22,Mondelez International,SMB,568.728,28.4364,28.4364,5.0,False
-3339,2023-08-22,Mondelez International,SMB,117.144,42.4647,42.4647,36.25,False
-3340,2023-08-22,Mondelez International,SMB,203.52,54.9504,54.9504,27.0,False
-3341,2023-08-22,Mondelez International,SMB,51.75,24.84,24.84,48.0,False
+3335,2023-08-22,Mondelez,SMB,17.12,4.9648,4.9648,28.999999999999996,False
+3336,2023-08-22,Mondelez,SMB,431.968,37.7972,37.7972,8.75,False
+3337,2023-08-22,Mondelez,SMB,129.92,10.3936,10.3936,8.0,False
+3338,2023-08-22,Mondelez,SMB,568.728,28.4364,28.4364,5.0,False
+3339,2023-08-22,Mondelez,SMB,117.144,42.4647,42.4647,36.25,False
+3340,2023-08-22,Mondelez,SMB,203.52,54.9504,54.9504,27.0,False
+3341,2023-08-22,Mondelez,SMB,51.75,24.84,24.84,48.0,False
 3342,2022-08-28,Aviva,SMB,122.97,60.2553,60.2553,49.0,False
 3343,2022-08-28,Aviva,SMB,244.615,20.967,20.967,8.57142857142857,False
 3344,2022-08-28,Aviva,SMB,59.97,28.7856,28.7856,48.0,False
@@ -3442,7 +3442,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3442,2020-03-11,Allstate,SMB,108.92,49.014,49.014,45.0,False
 3443,2023-11-20,Bank of America,Strategic,16.74,8.37,8.37,50.0,False
 3444,2023-11-20,Bank of America,Strategic,2504.74,626.185,626.185,25.0,True
-3445,2022-07-30,ExxonMobil,Strategic,84.784,-16.9568,-16.9568,-20.0,True
+3445,2022-07-30,Exxon Mobil,Strategic,84.784,-16.9568,-16.9568,-20.0,True
 3446,2021-06-12,Johnson & Johnson,SMB,29.9,5.083,5.083,17.0,False
 3447,2022-08-07,Walt Disney,Strategic,70.88,33.3136,33.3136,47.0,False
 3448,2023-06-12,Intel,Enterprise,3.76,1.0904,1.0904,29.000000000000004,False
@@ -3576,9 +3576,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3576,2021-03-19,Sprint Nextel,SMB,14.496,4.8924,4.8924,33.75,False
 3577,2022-06-08,AT&T,Enterprise,4.784,1.5548,1.5548,32.5,False
 3578,2022-06-08,AT&T,Enterprise,4.73,2.3177,2.3177,48.99999999999999,False
-3579,2022-07-26,News Corp.,SMB,7.89,0.3156,0.3156,4.0,False
-3580,2022-07-26,News Corp.,SMB,65.5,32.095,32.095,49.0,False
-3581,2022-07-26,News Corp.,SMB,2430.08,388.8128,388.8128,16.0,True
+3579,2022-07-26,News Corp,SMB,7.89,0.3156,0.3156,4.0,False
+3580,2022-07-26,News Corp,SMB,65.5,32.095,32.095,49.0,False
+3581,2022-07-26,News Corp,SMB,2430.08,388.8128,388.8128,16.0,True
 3582,2023-10-02,Trafigura Group,SMB,104.85,50.328,50.328,48.00000000000001,False
 3583,2021-12-10,AT&T,Strategic,3.9,1.521,1.521,38.99999999999999,False
 3584,2021-12-10,AT&T,Strategic,801.96,200.49,200.49,25.0,True
@@ -3835,10 +3835,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3835,2020-11-24,BNP Paribas,Strategic,611.058,-34.9176,-34.9176,-5.714285714285714,True
 3836,2020-04-08,Carrefour,Strategic,2.368,0.8288,0.8288,35.0,False
 3837,2020-04-08,Carrefour,Strategic,19.008,6.8904,6.8904,36.25,False
-3838,2020-07-26,Mondelez International,SMB,911.984,113.998,113.998,12.5,True
-3839,2020-07-26,Mondelez International,SMB,674.352,-109.5822,-109.5822,-16.25,True
-3840,2020-07-26,Mondelez International,SMB,134.01,36.1827,36.1827,27.0,False
-3841,2020-07-26,Mondelez International,SMB,170.97,70.0977,70.0977,41.0,False
+3838,2020-07-26,Mondelez,SMB,911.984,113.998,113.998,12.5,True
+3839,2020-07-26,Mondelez,SMB,674.352,-109.5822,-109.5822,-16.25,True
+3840,2020-07-26,Mondelez,SMB,134.01,36.1827,36.1827,27.0,False
+3841,2020-07-26,Mondelez,SMB,170.97,70.0977,70.0977,41.0,False
 3842,2020-06-08,Tyson Foods,Strategic,170.352,10.647,10.647,6.25,False
 3843,2020-10-28,Phillips 66,Strategic,7.184,2.245,2.245,31.25,False
 3844,2020-10-28,Phillips 66,Strategic,6.28,0.0628,0.0628,0.9999999999999999,False
@@ -3955,9 +3955,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3955,2020-04-04,Marathon Petroleum,SMB,5.47,2.3521,2.3521,43.00000000000001,False
 3956,2020-04-04,Marathon Petroleum,SMB,79.36,23.808,23.808,30.0,False
 3957,2022-06-27,Verizon Communications,SMB,22.14,6.4206,6.4206,28.999999999999996,False
-3958,2022-05-30,Mondelez International,SMB,11.277,-8.6457,-8.6457,-76.66666666666667,True
-3959,2022-05-30,Mondelez International,SMB,4.448,0.3336,0.3336,7.5,False
-3960,2022-05-30,Mondelez International,SMB,44.76,14.547,14.547,32.5,False
+3958,2022-05-30,Mondelez,SMB,11.277,-8.6457,-8.6457,-76.66666666666667,True
+3959,2022-05-30,Mondelez,SMB,4.448,0.3336,0.3336,7.5,False
+3960,2022-05-30,Mondelez,SMB,44.76,14.547,14.547,32.5,False
 3961,2021-10-19,Trafigura Group,Strategic,38.28,17.6088,17.6088,46.0,False
 3962,2021-10-19,Trafigura Group,Strategic,149.95,44.985,44.985,30.000000000000004,False
 3963,2023-02-20,Daimler,Enterprise,12.84,3.4668,3.4668,27.0,False
@@ -3975,8 +3975,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 3975,2022-03-30,Cisco Systems,SMB,414.0,124.2,124.2,30.0,False
 3976,2022-03-30,Cisco Systems,SMB,41.328,14.9814,14.9814,36.25,False
 3977,2022-10-23,Panasonic,SMB,39.92,11.1776,11.1776,27.999999999999996,False
-3978,2023-10-03,News Corp.,Enterprise,8.94,4.1124,4.1124,46.0,False
-3979,2023-10-03,News Corp.,Enterprise,84.784,-20.1362,-20.1362,-23.749999999999996,True
+3978,2023-10-03,News Corp,Enterprise,8.94,4.1124,4.1124,46.0,False
+3979,2023-10-03,News Corp,Enterprise,84.784,-20.1362,-20.1362,-23.749999999999996,True
 3980,2020-12-23,Huawei,Strategic,53.316,-19.5492,-19.5492,-36.666666666666664,True
 3981,2020-12-23,Huawei,Strategic,56.52,15.8256,15.8256,27.999999999999996,False
 3982,2023-12-16,Valero Energy,Enterprise,22.77,9.7911,9.7911,43.0,False
@@ -4021,8 +4021,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4021,2020-06-22,United Parcel Service,SMB,170.058,-4.8588,-4.8588,-2.857142857142857,True
 4022,2020-06-22,United Parcel Service,SMB,82.782,-15.1767,-15.1767,-18.333333333333336,True
 4023,2020-06-22,United Parcel Service,SMB,853.93,0.0,0.0,0.0,True
-4024,2023-10-28,ExxonMobil,Strategic,556.665,6.549,6.549,1.1764705882352944,False
-4025,2023-10-28,ExxonMobil,Strategic,95.84,34.742,34.742,36.24999999999999,False
+4024,2023-10-28,Exxon Mobil,Strategic,556.665,6.549,6.549,1.1764705882352944,False
+4025,2023-10-28,Exxon Mobil,Strategic,95.84,34.742,34.742,36.24999999999999,False
 4026,2023-08-12,Pfizer,Strategic,29.664,10.0116,10.0116,33.75,False
 4027,2023-08-12,Pfizer,Strategic,9.184,2.87,2.87,31.250000000000007,False
 4028,2023-08-12,Pfizer,Strategic,153.584,13.4386,13.4386,8.75,False
@@ -4140,7 +4140,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4140,2023-12-02,Microsoft,SMB,37.392,2.337,2.337,6.25,False
 4141,2023-12-02,Microsoft,SMB,79.12,13.846,13.846,17.5,False
 4142,2022-06-14,Tesco,SMB,18.9,8.694,8.694,46.00000000000001,False
-4143,2020-05-19,Mondelez International,SMB,57.42,26.4132,26.4132,46.0,False
+4143,2020-05-19,Mondelez,SMB,57.42,26.4132,26.4132,46.0,False
 4144,2023-01-31,Philip Morris International,Enterprise,12.74,5.733,5.733,44.99999999999999,False
 4145,2023-01-31,Philip Morris International,Enterprise,8.82,2.3814,2.3814,27.0,False
 4146,2023-01-31,Philip Morris International,Enterprise,120.784,-13.5882,-13.5882,-11.25,True
@@ -4273,7 +4273,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4273,2023-07-22,Morgan Stanley,SMB,71.928,6.2937,6.2937,8.75,False
 4274,2023-07-22,Morgan Stanley,SMB,25.99,7.5371,7.5371,28.999999999999996,False
 4275,2021-10-23,China National Petroleum,Strategic,3.592,1.1225,1.1225,31.25,False
-4276,2021-07-09,Mondelez International,Strategic,48.632,-121.58,-121.58,-250.0,True
+4276,2021-07-09,Mondelez,Strategic,48.632,-121.58,-121.58,-250.0,True
 4277,2023-08-19,Samsung Electronics,Enterprise,323.1,61.389,61.389,19.0,False
 4278,2022-04-17,Lowes,Strategic,9099.93,2365.9818,2365.9818,26.0,True
 4279,2022-04-17,Lowes,Strategic,9.96,3.2868,3.2868,32.99999999999999,False
@@ -4344,8 +4344,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4344,2023-03-20,Airbus,SMB,657.504,-131.5008,-131.5008,-20.0,True
 4345,2023-03-20,Airbus,SMB,99.54,10.9494,10.9494,11.0,False
 4346,2023-03-20,Airbus,SMB,199.96,85.9828,85.9828,43.0,False
-4347,2022-09-19,Mondelez International,SMB,631.782,140.396,140.396,22.222222222222218,False
-4348,2022-09-19,Mondelez International,SMB,60.72,26.1096,26.1096,43.0,False
+4347,2022-09-19,Mondelez,SMB,631.782,140.396,140.396,22.222222222222218,False
+4348,2022-09-19,Mondelez,SMB,60.72,26.1096,26.1096,43.0,False
 4349,2023-11-25,Engie,SMB,20.724,-15.1976,-15.1976,-73.33333333333333,True
 4350,2023-11-25,Engie,SMB,415.872,-41.5872,-41.5872,-10.0,True
 4351,2023-04-12,Comcast,SMB,16.768,1.4672,1.4672,8.75,False
@@ -4418,7 +4418,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4418,2023-04-10,Target,SMB,478.24,219.9904,219.9904,46.0,False
 4419,2020-12-20,Siemens,SMB,190.848,-21.4704,-21.4704,-11.25,True
 4420,2020-12-17,Chevron,SMB,5.484,-4.0216,-4.0216,-73.33333333333334,True
-4421,2021-11-17,Mondelez International,SMB,40.92,3.069,3.069,7.5,False
+4421,2021-11-17,Mondelez,SMB,40.92,3.069,3.069,7.5,False
 4422,2020-03-04,Anthem,SMB,15.552,2.3328,2.3328,15.000000000000002,False
 4423,2023-05-19,Johnson & Johnson,Strategic,17.24,4.4824,4.4824,26.0,False
 4424,2023-05-19,Johnson & Johnson,Strategic,302.94,75.735,75.735,25.0,False
@@ -4436,8 +4436,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4436,2022-05-04,Daimler,SMB,2.182,-3.6003,-3.6003,-165.0,True
 4437,2022-05-04,Daimler,SMB,27.384,2.7384,2.7384,10.0,False
 4438,2022-05-04,Daimler,SMB,26.406,-71.2962,-71.2962,-270.0,True
-4439,2022-12-28,News Corp.,SMB,10.368,3.6288,3.6288,35.0,False
-4440,2022-12-28,News Corp.,SMB,23.68,7.4,7.4,31.25,False
+4439,2022-12-28,News Corp,SMB,10.368,3.6288,3.6288,35.0,False
+4440,2022-12-28,News Corp,SMB,23.68,7.4,7.4,31.25,False
 4441,2022-07-23,PepsiCo,SMB,109.95,36.2835,36.2835,32.99999999999999,False
 4442,2022-07-23,PepsiCo,SMB,965.85,135.219,135.219,13.999999999999998,True
 4443,2022-07-23,PepsiCo,SMB,29.2,10.512,10.512,36.00000000000001,False
@@ -4674,11 +4674,11 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4674,2022-08-01,Target,SMB,118.99,33.3172,33.3172,28.000000000000004,False
 4675,2022-08-01,Target,SMB,272.94,30.0234,30.0234,11.0,False
 4676,2023-03-28,Home Depot,SMB,15.008,1.5008,1.5008,10.0,False
-4677,2020-03-14,Mondelez International,SMB,33.088,11.1672,11.1672,33.75,False
-4678,2020-03-14,Mondelez International,SMB,80.98,3.2392,3.2392,3.9999999999999996,False
-4679,2020-03-14,Mondelez International,SMB,82.8,6.624,6.624,8.0,False
-4680,2020-03-14,Mondelez International,SMB,21.36,5.7672,5.7672,27.0,False
-4681,2020-03-14,Mondelez International,SMB,62.048,20.1656,20.1656,32.5,False
+4677,2020-03-14,Mondelez,SMB,33.088,11.1672,11.1672,33.75,False
+4678,2020-03-14,Mondelez,SMB,80.98,3.2392,3.2392,3.9999999999999996,False
+4679,2020-03-14,Mondelez,SMB,82.8,6.624,6.624,8.0,False
+4680,2020-03-14,Mondelez,SMB,21.36,5.7672,5.7672,27.0,False
+4681,2020-03-14,Mondelez,SMB,62.048,20.1656,20.1656,32.5,False
 4682,2022-07-15,Coca-Cola,SMB,29.61,13.3245,13.3245,45.0,False
 4683,2022-12-02,Boeing,SMB,863.928,86.3928,86.3928,10.0,True
 4684,2022-08-30,Walgreens,Strategic,241.92,-56.448,-56.448,-23.333333333333332,True
@@ -4714,7 +4714,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4714,2020-12-16,Kroger,SMB,56.568,-74.9526,-74.9526,-132.50000000000003,True
 4715,2023-05-19,Valero Energy,SMB,344.704,38.7792,38.7792,11.25,False
 4716,2021-05-12,AmerisourceBergen,SMB,201.584,20.1584,20.1584,10.0,False
-4717,2023-12-04,News Corp.,Enterprise,521.96,88.7332,88.7332,17.0,False
+4717,2023-12-04,News Corp,Enterprise,521.96,88.7332,88.7332,17.0,False
 4718,2021-12-12,Kroger,SMB,8.22,2.2194,2.2194,26.999999999999996,False
 4719,2021-10-10,Siemens,Strategic,45.36,21.7728,21.7728,48.0,False
 4720,2021-04-18,Alphabet,Enterprise,947.17,9.4717,9.4717,1.0,True
@@ -4825,8 +4825,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4825,2022-11-22,Banco Santander,SMB,127.554,-9.111,-9.111,-7.142857142857144,True
 4826,2022-11-22,Banco Santander,SMB,77.952,15.5904,15.5904,20.0,False
 4827,2023-11-13,American Express,Strategic,14.016,4.9056,4.9056,35.0,False
-4828,2020-11-01,ExxonMobil,Strategic,69.52,19.4656,19.4656,27.999999999999996,False
-4829,2020-11-01,ExxonMobil,Strategic,5.64,1.6356,1.6356,28.999999999999996,False
+4828,2020-11-01,Exxon Mobil,Strategic,69.52,19.4656,19.4656,27.999999999999996,False
+4829,2020-11-01,Exxon Mobil,Strategic,5.64,1.6356,1.6356,28.999999999999996,False
 4830,2022-05-16,J.P. Morgan Chase,SMB,13.776,4.4772,4.4772,32.5,False
 4831,2020-11-07,Tyson Foods,SMB,245.88,68.8464,68.8464,28.000000000000004,False
 4832,2020-11-07,Tyson Foods,SMB,36.63,9.8901,9.8901,27.0,False
@@ -4905,8 +4905,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4905,2020-12-01,PepsiCo,Strategic,674.058,-19.2588,-19.2588,-2.857142857142857,True
 4906,2020-10-14,American Express,Strategic,22.92,11.0016,11.0016,48.0,False
 4907,2020-10-14,American Express,Strategic,269.9,16.194,16.194,6.000000000000001,False
-4908,2020-11-18,ExxonMobil,SMB,11.808,-8.6592,-8.6592,-73.33333333333334,True
-4909,2020-11-18,ExxonMobil,SMB,9.588,-2.0774,-2.0774,-21.666666666666668,True
+4908,2020-11-18,Exxon Mobil,SMB,11.808,-8.6592,-8.6592,-73.33333333333334,True
+4909,2020-11-18,Exxon Mobil,SMB,9.588,-2.0774,-2.0774,-21.666666666666668,True
 4910,2023-01-15,BNP Paribas,SMB,18.336,6.6468,6.6468,36.25000000000001,False
 4911,2023-01-15,BNP Paribas,SMB,36.288,12.7008,12.7008,35.0,False
 4912,2023-01-15,BNP Paribas,SMB,111.984,6.999,6.999,6.25,False
@@ -4987,8 +4987,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 4987,2022-04-25,State Farm Insurance,Enterprise,15.552,5.4432,5.4432,35.0,False
 4988,2022-04-25,State Farm Insurance,Enterprise,1325.76,149.148,149.148,11.25,True
 4989,2022-04-25,State Farm Insurance,Enterprise,3.108,-2.1756,-2.1756,-70.0,True
-4990,2023-09-01,ExxonMobil,Enterprise,6.672,2.1684,2.1684,32.5,False
-4991,2023-09-01,ExxonMobil,Enterprise,689.408,77.5584,77.5584,11.25,False
+4990,2023-09-01,Exxon Mobil,Enterprise,6.672,2.1684,2.1684,32.5,False
+4991,2023-09-01,Exxon Mobil,Enterprise,689.408,77.5584,77.5584,11.25,False
 4992,2023-12-08,Ford Motor,Strategic,1889.99,-2929.4845,-2929.4845,-155.0,True
 4993,2021-12-18,BNP Paribas,Strategic,55.936,18.8784,18.8784,33.75,False
 4994,2021-12-18,BNP Paribas,Strategic,18.432,5.9904,5.9904,32.5,False
@@ -5114,7 +5114,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5114,2022-01-31,Lukoil,SMB,15.552,5.4432,5.4432,35.0,False
 5115,2022-11-18,Tyson Foods,SMB,10.776,3.3675,3.3675,31.25,False
 5116,2023-07-26,Aetna,SMB,3.304,1.0738,1.0738,32.50000000000001,False
-5117,2023-11-12,News Corp.,SMB,35.48,0.0,0.0,0.0,False
+5117,2023-11-12,News Corp,SMB,35.48,0.0,0.0,0.0,False
 5118,2021-09-26,Oracle,SMB,34.44,16.1868,16.1868,47.00000000000001,False
 5119,2021-09-26,Oracle,SMB,629.93,296.0671,296.0671,47.0,False
 5120,2021-09-26,Oracle,SMB,79.056,28.6578,28.6578,36.25000000000001,False
@@ -5131,8 +5131,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5131,2020-09-14,China National Petroleum,SMB,44.82,21.0654,21.0654,47.0,False
 5132,2023-12-30,Allianz,Strategic,101.12,37.4144,37.4144,37.0,False
 5133,2021-06-21,Prudential Financial,SMB,107.976,37.7916,37.7916,35.0,False
-5134,2023-11-27,News Corp.,Enterprise,58.73,14.6825,14.6825,25.0,False
-5135,2023-11-27,News Corp.,Enterprise,93.344,32.6704,32.6704,35.0,False
+5134,2023-11-27,News Corp,Enterprise,58.73,14.6825,14.6825,25.0,False
+5135,2023-11-27,News Corp,Enterprise,93.344,32.6704,32.6704,35.0,False
 5136,2022-10-24,Royal Dutch Shell,Enterprise,17.05,8.184,8.184,47.99999999999999,False
 5137,2021-12-14,Engie,SMB,8.096,2.7324,2.7324,33.75,False
 5138,2022-11-14,PepsiCo,Strategic,30.36,13.0548,13.0548,43.0,False
@@ -5183,7 +5183,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5183,2023-09-13,Ford Motor,Strategic,45.78,22.89,22.89,50.0,False
 5184,2023-09-25,Bank of America,SMB,40.29,10.0725,10.0725,25.0,False
 5185,2023-09-25,Bank of America,SMB,38.71,17.8066,17.8066,46.0,False
-5186,2021-10-10,ExxonMobil,SMB,1801.632,-337.806,-337.806,-18.749999999999996,True
+5186,2021-10-10,Exxon Mobil,SMB,1801.632,-337.806,-337.806,-18.749999999999996,True
 5187,2021-11-27,Philip Morris International,Enterprise,748.752,-162.2296,-162.2296,-21.666666666666668,True
 5188,2021-09-13,Volkswagen,SMB,199.96,15.9968,15.9968,8.0,False
 5189,2021-09-13,Volkswagen,SMB,1516.2,394.212,394.212,26.0,True
@@ -5269,8 +5269,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5269,2023-11-17,Sprint Nextel,Enterprise,52.44,24.1224,24.1224,46.0,False
 5270,2023-09-12,Tyson Foods,SMB,32.36,11.6496,11.6496,36.0,False
 5271,2023-09-12,Tyson Foods,SMB,406.6,113.848,113.848,27.999999999999996,False
-5272,2023-01-17,ExxonMobil,Strategic,27.92,8.0968,8.0968,28.999999999999996,False
-5273,2023-01-17,ExxonMobil,Strategic,399.672,-14.9877,-14.9877,-3.75,True
+5272,2023-01-17,Exxon Mobil,Strategic,27.92,8.0968,8.0968,28.999999999999996,False
+5273,2023-01-17,Exxon Mobil,Strategic,399.672,-14.9877,-14.9877,-3.75,True
 5274,2022-11-27,Nissan Motor,Enterprise,3.744,-2.6208,-2.6208,-70.0,True
 5275,2021-11-07,Philip Morris International,SMB,715.2,178.8,178.8,25.0,False
 5276,2023-12-15,Merck,Strategic,159.8,70.312,70.312,43.99999999999999,False
@@ -5302,7 +5302,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5302,2022-05-31,Walt Disney,Strategic,1979.7,653.301,653.301,33.0,True
 5303,2022-05-31,Walt Disney,Strategic,62.1,29.808,29.808,48.0,False
 5304,2020-11-16,Intel,SMB,37.296,-1.0656,-1.0656,-2.857142857142857,True
-5305,2020-09-21,ExxonMobil,Enterprise,8.544,-7.476,-7.476,-87.5,True
+5305,2020-09-21,Exxon Mobil,Enterprise,8.544,-7.476,-7.476,-87.5,True
 5306,2022-02-21,Aviva,Strategic,68.95,28.959,28.959,42.0,False
 5307,2022-02-21,Aviva,Strategic,296.37,80.0199,80.0199,27.0,False
 5308,2022-02-21,Aviva,Strategic,39.98,1.999,1.999,5.000000000000001,False
@@ -5340,8 +5340,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5340,2021-11-09,UnitedHealth Group,SMB,12.24,5.7528,5.7528,47.0,False
 5341,2021-11-09,UnitedHealth Group,SMB,13.98,6.0114,6.0114,43.0,False
 5342,2021-11-09,UnitedHealth Group,SMB,899.95,53.997,53.997,6.0,True
-5343,2020-11-21,ExxonMobil,Strategic,1.632,0.5508,0.5508,33.75,False
-5344,2020-11-21,ExxonMobil,Strategic,267.96,16.7475,16.7475,6.25,False
+5343,2020-11-21,Exxon Mobil,Strategic,1.632,0.5508,0.5508,33.75,False
+5344,2020-11-21,Exxon Mobil,Strategic,267.96,16.7475,16.7475,6.25,False
 5345,2021-10-11,Bosch,SMB,31.95,2.2365,2.2365,6.999999999999999,False
 5346,2023-03-22,Aetna,SMB,725.84,210.4936,210.4936,28.999999999999996,False
 5347,2023-03-22,Aetna,SMB,10.896,3.9498,3.9498,36.25,False
@@ -5427,7 +5427,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5427,2022-12-04,Goldman Sachs Group,SMB,111.9,51.474,51.474,46.0,False
 5428,2022-06-15,Intel,Enterprise,599.165,35.245,35.245,5.88235294117647,False
 5429,2022-09-03,State Farm Insurance,Enterprise,46.53,12.0978,12.0978,26.0,False
-5430,2020-09-05,Mondelez International,SMB,31.984,1.999,1.999,6.25,False
+5430,2020-09-05,Mondelez,SMB,31.984,1.999,1.999,6.25,False
 5431,2023-10-22,Toyota Motor,Enterprise,161.568,16.1568,16.1568,10.0,False
 5432,2023-10-22,Toyota Motor,Enterprise,4.064,1.3716,1.3716,33.75,False
 5433,2023-10-22,Toyota Motor,Enterprise,6.216,-4.9728,-4.9728,-80.0,True
@@ -5582,9 +5582,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5582,2023-10-05,Abbott Laboratories,Enterprise,19.98,8.5914,8.5914,43.0,False
 5583,2022-05-10,Abbott Laboratories,Enterprise,8.0,3.44,3.44,43.0,False
 5584,2020-12-15,ConocoPhillips,SMB,6.16,1.9712,1.9712,32.0,False
-5585,2023-12-01,ExxonMobil,Enterprise,83.56,1.6712,1.6712,2.0,False
-5586,2023-12-01,ExxonMobil,Enterprise,546.06,163.818,163.818,30.000000000000004,False
-5587,2023-12-01,ExxonMobil,Enterprise,269.49,5.3898,5.3898,2.0,False
+5585,2023-12-01,Exxon Mobil,Enterprise,83.56,1.6712,1.6712,2.0,False
+5586,2023-12-01,Exxon Mobil,Enterprise,546.06,163.818,163.818,30.000000000000004,False
+5587,2023-12-01,Exxon Mobil,Enterprise,269.49,5.3898,5.3898,2.0,False
 5588,2021-03-19,General Electric,SMB,10.9,3.597,3.597,32.99999999999999,False
 5589,2020-07-19,Home Depot,Enterprise,6.096,2.2098,2.2098,36.25,False
 5590,2022-12-09,BNP Paribas,SMB,34.05,9.534,9.534,28.000000000000004,False
@@ -5772,13 +5772,13 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5772,2021-09-24,Boeing,Strategic,1158.12,335.8548,335.8548,29.000000000000004,True
 5773,2021-11-26,Carrefour,Strategic,599.99,233.9961,233.9961,39.0,False
 5774,2022-09-01,Anthem,SMB,23.968,2.3968,2.3968,10.0,False
-5775,2022-04-13,Mondelez International,SMB,638.288,-31.9144,-31.9144,-5.0,True
-5776,2022-04-13,Mondelez International,SMB,13.208,4.6228,4.6228,35.0,False
+5775,2022-04-13,Mondelez,SMB,638.288,-31.9144,-31.9144,-5.0,True
+5776,2022-04-13,Mondelez,SMB,13.208,4.6228,4.6228,35.0,False
 5777,2022-12-05,ConocoPhillips,SMB,15.528,5.823,5.823,37.5,False
 5778,2022-12-05,Toyota Motor,SMB,104.85,50.328,50.328,48.00000000000001,False
 5779,2020-11-11,AT&T,SMB,30.48,7.9248,7.9248,26.0,False
 5780,2020-11-11,AT&T,SMB,112.648,11.2648,11.2648,10.0,False
-5781,2021-04-02,ExxonMobil,SMB,71.976,24.2919,24.2919,33.75,False
+5781,2021-04-02,Exxon Mobil,SMB,71.976,24.2919,24.2919,33.75,False
 5782,2021-12-12,Prudential Financial,SMB,2.21,0.5967,0.5967,27.0,False
 5783,2021-12-12,Prudential Financial,SMB,15.52,7.4496,7.4496,48.00000000000001,False
 5784,2021-12-12,Prudential Financial,SMB,36.44,16.398,16.398,45.0,False
@@ -5800,7 +5800,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5800,2020-08-20,PepsiCo,SMB,421.372,-6.0196,-6.0196,-1.4285714285714284,True
 5801,2020-07-11,Engie,SMB,575.968,43.1976,43.1976,7.500000000000001,False
 5802,2020-07-11,Engie,SMB,10.368,3.6288,3.6288,35.0,False
-5803,2021-03-22,Mondelez International,SMB,15.984,1.1988,1.1988,7.500000000000001,False
+5803,2021-03-22,Mondelez,SMB,15.984,1.1988,1.1988,7.500000000000001,False
 5804,2023-05-13,Sysco,Enterprise,10.272,1.1556,1.1556,11.249999999999998,False
 5805,2023-11-14,Tyson Foods,Strategic,61.792,6.1792,6.1792,10.0,False
 5806,2023-11-14,Tyson Foods,Strategic,205.9992,-27.2646,-27.2646,-13.23529411764706,True
@@ -5830,8 +5830,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5830,2022-12-04,Anthem,SMB,581.96,104.7528,104.7528,17.999999999999996,False
 5831,2022-12-04,Anthem,SMB,29.98,8.0946,8.0946,26.999999999999996,False
 5832,2021-07-18,FedEx,SMB,519.96,176.7864,176.7864,34.0,False
-5833,2022-07-22,Mondelez International,SMB,6.264,2.0358,2.0358,32.5,False
-5834,2022-07-22,Mondelez International,SMB,363.92,0.0,0.0,0.0,False
+5833,2022-07-22,Mondelez,SMB,6.264,2.0358,2.0358,32.5,False
+5834,2022-07-22,Mondelez,SMB,363.92,0.0,0.0,0.0,False
 5835,2021-06-09,Volkswagen,SMB,64.2,-42.8,-42.8,-66.66666666666666,True
 5836,2021-06-09,Volkswagen,SMB,38.52,-26.964,-26.964,-70.0,True
 5837,2021-06-09,Volkswagen,SMB,72.6,-8.1675,-8.1675,-11.250000000000002,True
@@ -5857,7 +5857,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5857,2021-08-05,Walt Disney,Strategic,1.362,-2.1792,-2.1792,-159.99999999999997,True
 5858,2021-08-05,Walt Disney,Strategic,14.76,-11.439,-11.439,-77.5,True
 5859,2023-09-04,Lowes,SMB,239.666,14.098,14.098,5.882352941176471,False
-5860,2021-11-01,ExxonMobil,SMB,301.96,45.294,45.294,15.0,False
+5860,2021-11-01,Exxon Mobil,SMB,301.96,45.294,45.294,15.0,False
 5861,2021-04-29,Microsoft,Enterprise,7.968,2.8884,2.8884,36.25,False
 5862,2022-05-02,Volkswagen,SMB,109.92,53.8608,53.8608,49.0,False
 5863,2022-05-02,Volkswagen,SMB,19.44,9.3312,9.3312,48.00000000000001,False
@@ -5869,14 +5869,14 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5869,2022-01-04,Allianz,Strategic,104.58,-80.178,-80.178,-76.66666666666666,True
 5870,2022-11-08,Enel,Enterprise,1603.136,100.196,100.196,6.25,True
 5871,2022-06-15,Verizon Communications,Strategic,1293.488,80.843,80.843,6.25,True
-5872,2022-09-25,Mondelez International,SMB,127.95,21.7515,21.7515,17.0,False
+5872,2022-09-25,Mondelez,SMB,127.95,21.7515,21.7515,17.0,False
 5873,2023-03-31,Royal Dutch Shell,Enterprise,59.76,16.7328,16.7328,28.000000000000004,False
 5874,2023-06-05,Lukoil,Enterprise,108.08,54.04,54.04,50.0,False
 5875,2023-06-05,Lukoil,Enterprise,9.54,4.3884,4.3884,46.0,False
 5876,2021-04-07,AT&T,Enterprise,11.736,1.0269,1.0269,8.75,False
-5877,2020-05-21,News Corp.,Enterprise,447.86,219.4514,219.4514,49.0,False
-5878,2020-05-21,News Corp.,Enterprise,17.94,8.7906,8.7906,48.99999999999999,False
-5879,2020-05-21,News Corp.,Enterprise,245.88,68.8464,68.8464,28.000000000000004,False
+5877,2020-05-21,News Corp,Enterprise,447.86,219.4514,219.4514,49.0,False
+5878,2020-05-21,News Corp,Enterprise,17.94,8.7906,8.7906,48.99999999999999,False
+5879,2020-05-21,News Corp,Enterprise,245.88,68.8464,68.8464,28.000000000000004,False
 5880,2022-09-06,Engie,SMB,192.16,92.2368,92.2368,48.00000000000001,False
 5881,2022-09-19,PepsiCo,Strategic,801.568,50.098,50.098,6.25,True
 5882,2022-09-19,PepsiCo,Strategic,368.91,180.7659,180.7659,48.99999999999999,False
@@ -5936,8 +5936,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 5936,2022-07-05,Philip Morris International,Enterprise,25.4,8.636,8.636,34.0,False
 5937,2022-07-05,Philip Morris International,Enterprise,177.48,19.9665,19.9665,11.25,False
 5938,2022-07-05,Philip Morris International,Enterprise,71.976,8.997,8.997,12.5,False
-5939,2023-05-20,Mondelez International,SMB,95.992,9.5992,9.5992,10.0,False
-5940,2023-05-20,Mondelez International,SMB,13.216,4.2952,4.2952,32.50000000000001,False
+5939,2023-05-20,Mondelez,SMB,95.992,9.5992,9.5992,10.0,False
+5940,2023-05-20,Mondelez,SMB,13.216,4.2952,4.2952,32.50000000000001,False
 5941,2023-10-13,Aviva,SMB,435.84,130.752,130.752,30.000000000000004,False
 5942,2023-10-13,Aviva,SMB,5.88,1.5876,1.5876,26.999999999999996,False
 5943,2022-08-07,ConocoPhillips,SMB,211.168,18.4772,18.4772,8.75,False
@@ -6050,9 +6050,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6050,2022-06-16,Oracle,SMB,173.488,54.215,54.215,31.25,False
 6051,2021-04-25,Tyson Foods,SMB,57.75,16.17,16.17,28.000000000000004,False
 6052,2021-04-25,Tyson Foods,SMB,272.4,76.272,76.272,28.000000000000004,False
-6053,2022-09-24,ExxonMobil,Enterprise,11.952,4.0338,4.0338,33.75,False
-6054,2022-09-24,ExxonMobil,Enterprise,28.0,7.7,7.7,27.500000000000004,False
-6055,2022-09-24,ExxonMobil,Enterprise,12.201,-9.7608,-9.7608,-80.0,True
+6053,2022-09-24,Exxon Mobil,Enterprise,11.952,4.0338,4.0338,33.75,False
+6054,2022-09-24,Exxon Mobil,Enterprise,28.0,7.7,7.7,27.500000000000004,False
+6055,2022-09-24,Exxon Mobil,Enterprise,12.201,-9.7608,-9.7608,-80.0,True
 6056,2022-08-19,Walgreens,SMB,2.068,-3.4122,-3.4122,-165.0,True
 6057,2022-08-19,Walgreens,SMB,83.84,30.392,30.392,36.25,False
 6058,2020-03-02,Intel,Enterprise,11.36,5.3392,5.3392,47.0,False
@@ -6114,8 +6114,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6114,2022-11-13,United Parcel Service,SMB,1537.074,0.0,0.0,0.0,True
 6115,2022-11-13,United Parcel Service,SMB,449.372,-12.8392,-12.8392,-2.857142857142857,True
 6116,2022-03-15,Engie,Strategic,41.904,14.1426,14.1426,33.75,False
-6117,2022-11-14,News Corp.,Enterprise,2279.96,592.7896,592.7896,25.999999999999996,True
-6118,2022-11-14,News Corp.,Enterprise,14.94,6.8724,6.8724,46.0,False
+6117,2022-11-14,News Corp,Enterprise,2279.96,592.7896,592.7896,25.999999999999996,True
+6118,2022-11-14,News Corp,Enterprise,14.94,6.8724,6.8724,46.0,False
 6119,2023-09-20,Walmart,Strategic,191.976,19.1976,19.1976,10.0,False
 6120,2023-09-20,Walmart,Strategic,23.832,6.5538,6.5538,27.499999999999996,False
 6121,2023-09-20,Walmart,Strategic,409.216,61.3824,61.3824,15.0,False
@@ -6148,7 +6148,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6148,2023-11-22,Phillips 66,Strategic,40.736,14.7668,14.7668,36.25000000000001,False
 6149,2022-06-28,Honda Motor,SMB,201.584,12.599,12.599,6.25,False
 6150,2023-12-29,UnitedHealth Group,Strategic,340.704,-34.0704,-34.0704,-10.0,True
-6151,2022-04-09,News Corp.,SMB,354.9,88.725,88.725,25.0,False
+6151,2022-04-09,News Corp,SMB,354.9,88.725,88.725,25.0,False
 6152,2020-03-18,Home Depot,Enterprise,1198.33,70.49,70.49,5.88235294117647,True
 6153,2023-07-04,Cigna,SMB,87.92,0.8792,0.8792,1.0,False
 6154,2023-04-21,Prudential Financial,Strategic,51.968,10.3936,10.3936,20.0,False
@@ -6168,8 +6168,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6168,2021-04-20,Home Depot,SMB,117.456,44.046,44.046,37.5,False
 6169,2021-09-19,Abbott Laboratories,Strategic,22.96,11.2504,11.2504,49.0,False
 6170,2020-08-27,Anthem,SMB,13.36,6.4128,6.4128,48.0,False
-6171,2022-12-20,Mondelez International,Strategic,34.248,11.5587,11.5587,33.75,False
-6172,2022-12-20,Mondelez International,Strategic,3.52,1.0208,1.0208,28.999999999999996,False
+6171,2022-12-20,Mondelez,Strategic,34.248,11.5587,11.5587,33.75,False
+6172,2022-12-20,Mondelez,Strategic,3.52,1.0208,1.0208,28.999999999999996,False
 6173,2020-08-02,Siemens,Enterprise,26.7,12.549,12.549,47.0,False
 6174,2020-08-02,Siemens,Enterprise,21.2,9.116,9.116,43.0,False
 6175,2020-08-02,Siemens,Enterprise,838.38,226.3626,226.3626,26.999999999999996,True
@@ -6256,7 +6256,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6256,2023-09-10,Bosch,Strategic,9.856,3.4496,3.4496,35.0,False
 6257,2021-09-06,Fannie Mae,Enterprise,3.444,-2.5256,-2.5256,-73.33333333333333,True
 6258,2023-11-03,Valero Energy,Strategic,384.592,-81.7258,-81.7258,-21.250000000000004,True
-6259,2021-03-28,Mondelez International,SMB,22.92,11.2308,11.2308,49.0,False
+6259,2021-03-28,Mondelez,SMB,22.92,11.2308,11.2308,49.0,False
 6260,2021-08-13,Microsoft,SMB,11.36,5.5664,5.5664,49.0,False
 6261,2021-05-12,Morgan Stanley,SMB,14.592,4.9248,4.9248,33.75,False
 6262,2023-07-24,Oracle,Strategic,41.4,19.872,19.872,48.00000000000001,False
@@ -6374,7 +6374,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6374,2023-10-04,Merck,Enterprise,371.97,66.9546,66.9546,18.0,False
 6375,2020-04-29,Intel,Strategic,561.584,70.198,70.198,12.5,False
 6376,2020-04-29,Intel,Strategic,99.92,-1.249,-1.249,-1.25,True
-6377,2022-10-08,ExxonMobil,Enterprise,4.928,1.7248,1.7248,35.0,False
+6377,2022-10-08,Exxon Mobil,Enterprise,4.928,1.7248,1.7248,35.0,False
 6378,2022-12-16,Walt Disney,SMB,14.76,4.2804,4.2804,29.000000000000004,False
 6379,2023-04-11,Kroger,Enterprise,99.99,41.9958,41.9958,42.00000000000001,False
 6380,2023-04-11,Kroger,Enterprise,286.15,71.5375,71.5375,25.0,False
@@ -6402,7 +6402,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6402,2023-05-31,Berkshire Hathaway,SMB,241.96,33.8744,33.8744,14.000000000000002,False
 6403,2023-05-31,Berkshire Hathaway,SMB,3.89,1.8672,1.8672,48.0,False
 6404,2023-05-31,Berkshire Hathaway,SMB,8.01,3.0438,3.0438,38.0,False
-6405,2021-11-30,News Corp.,SMB,177.48,19.9665,19.9665,11.25,False
+6405,2021-11-30,News Corp,SMB,177.48,19.9665,19.9665,11.25,False
 6406,2023-09-01,China National Petroleum,Strategic,569.568,7.1196,7.1196,1.25,False
 6407,2023-09-01,China National Petroleum,Strategic,149.73,43.4217,43.4217,29.000000000000004,False
 6408,2023-05-15,Lukoil,SMB,899.43,-12.849,-12.849,-1.4285714285714286,True
@@ -6420,7 +6420,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6420,2022-11-01,Valero Energy,Strategic,368.97,81.1734,81.1734,21.999999999999996,False
 6421,2022-11-01,Valero Energy,Strategic,12.39,3.4692,3.4692,27.999999999999996,False
 6422,2022-11-01,Valero Energy,Strategic,332.94,9.9882,9.9882,3.0000000000000004,False
-6423,2020-07-26,ExxonMobil,Strategic,111.93,34.6983,34.6983,31.0,False
+6423,2020-07-26,Exxon Mobil,Strategic,111.93,34.6983,34.6983,31.0,False
 6424,2021-10-24,Phillips 66,Enterprise,454.272,-73.8192,-73.8192,-16.25,True
 6425,2023-08-20,Prudential Financial,SMB,19.44,9.3312,9.3312,48.00000000000001,False
 6426,2022-05-24,BMW,SMB,8399.976,1119.9968,1119.9968,13.33333333333333,True
@@ -6450,7 +6450,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6450,2021-09-25,Aviva,SMB,10.76,5.1648,5.1648,48.0,False
 6451,2021-09-25,Aviva,SMB,45.68,21.0128,21.0128,46.0,False
 6452,2021-09-25,Aviva,SMB,6.7,2.211,2.211,32.99999999999999,False
-6453,2021-12-19,Mondelez International,SMB,158.376,13.8579,13.8579,8.75,False
+6453,2021-12-19,Mondelez,SMB,158.376,13.8579,13.8579,8.75,False
 6454,2021-10-08,Anthem,SMB,3.44,0.559,0.559,16.25,False
 6455,2023-08-01,Chevron,SMB,56.56,15.2712,15.2712,27.0,False
 6456,2023-08-01,Chevron,SMB,36.96,11.4576,11.4576,31.0,False
@@ -6566,10 +6566,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6566,2020-05-07,Johnson & Johnson,SMB,872.32,244.2496,244.2496,27.999999999999996,True
 6567,2023-02-06,Tyson Foods,SMB,243.992,-426.986,-426.986,-175.0,True
 6568,2023-02-06,Tyson Foods,SMB,7.12,0.712,0.712,10.0,False
-6569,2020-04-18,Mondelez International,SMB,2.688,1.008,1.008,37.5,False
-6570,2020-04-18,Mondelez International,SMB,317.058,-18.1176,-18.1176,-5.714285714285714,True
-6571,2020-04-18,Mondelez International,SMB,149.352,50.4063,50.4063,33.75,False
-6572,2020-04-18,Mondelez International,SMB,227.976,28.497,28.497,12.5,False
+6569,2020-04-18,Mondelez,SMB,2.688,1.008,1.008,37.5,False
+6570,2020-04-18,Mondelez,SMB,317.058,-18.1176,-18.1176,-5.714285714285714,True
+6571,2020-04-18,Mondelez,SMB,149.352,50.4063,50.4063,33.75,False
+6572,2020-04-18,Mondelez,SMB,227.976,28.497,28.497,12.5,False
 6573,2022-05-11,Goldman Sachs Group,SMB,11.96,5.8604,5.8604,49.0,False
 6574,2022-11-26,Nissan Motor,Strategic,563.4,67.608,67.608,12.000000000000002,False
 6575,2022-11-26,Nissan Motor,Strategic,319.92,118.3704,118.3704,37.0,False
@@ -6577,9 +6577,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6577,2023-03-04,Kroger,SMB,170.352,-17.0352,-17.0352,-10.0,True
 6578,2021-12-06,Morgan Stanley,SMB,173.94,50.4426,50.4426,28.999999999999996,False
 6579,2020-08-25,Carrefour,SMB,1007.944,75.5958,75.5958,7.5,True
-6580,2022-10-23,ExxonMobil,SMB,6.68,3.2064,3.2064,48.0,False
-6581,2022-10-23,ExxonMobil,SMB,8.34,2.2518,2.2518,26.999999999999996,False
-6582,2022-10-23,ExxonMobil,SMB,101.94,30.582,30.582,30.0,False
+6580,2022-10-23,Exxon Mobil,SMB,6.68,3.2064,3.2064,48.0,False
+6581,2022-10-23,Exxon Mobil,SMB,8.34,2.2518,2.2518,26.999999999999996,False
+6582,2022-10-23,Exxon Mobil,SMB,101.94,30.582,30.582,30.0,False
 6583,2022-08-08,Banco Santander,Strategic,179.97,86.3856,86.3856,48.0,False
 6584,2023-07-22,PepsiCo,SMB,101.94,29.5626,29.5626,28.999999999999996,False
 6585,2023-07-22,PepsiCo,SMB,271.96,67.99,67.99,25.0,False
@@ -6848,8 +6848,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6848,2022-07-19,Daimler,SMB,55.992,3.4995,3.4995,6.25,False
 6849,2022-06-19,Aviva,SMB,76.864,26.9024,26.9024,35.0,False
 6850,2020-04-20,Walt Disney,SMB,59.92,27.5632,27.5632,46.0,False
-6851,2022-01-08,ExxonMobil,Strategic,1565.88,407.1288,407.1288,26.0,True
-6852,2022-01-08,ExxonMobil,Strategic,106.05,49.8435,49.8435,47.0,False
+6851,2022-01-08,Exxon Mobil,Strategic,1565.88,407.1288,407.1288,26.0,True
+6852,2022-01-08,Exxon Mobil,Strategic,106.05,49.8435,49.8435,47.0,False
 6853,2023-12-24,Fannie Mae,Strategic,62.04,17.3712,17.3712,28.000000000000004,False
 6854,2023-12-24,Fannie Mae,Strategic,494.97,148.491,148.491,30.0,False
 6855,2023-12-24,Fannie Mae,Strategic,367.96,14.7184,14.7184,4.000000000000001,False
@@ -6925,10 +6925,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 6925,2021-11-30,Caterpillar,SMB,23.66,10.8836,10.8836,46.0,False
 6926,2021-11-30,Caterpillar,SMB,681.408,42.588,42.588,6.25,False
 6927,2022-07-29,Cigna,SMB,18.9,8.694,8.694,46.00000000000001,False
-6928,2022-06-24,Mondelez International,SMB,93.68,25.2936,25.2936,27.0,False
-6929,2022-06-24,Mondelez International,SMB,21.93,10.3071,10.3071,47.0,False
-6930,2022-06-24,Mondelez International,SMB,862.344,97.0137,97.0137,11.249999999999998,True
-6931,2022-06-24,Mondelez International,SMB,19.98,9.3906,9.3906,47.0,False
+6928,2022-06-24,Mondelez,SMB,93.68,25.2936,25.2936,27.0,False
+6929,2022-06-24,Mondelez,SMB,21.93,10.3071,10.3071,47.0,False
+6930,2022-06-24,Mondelez,SMB,862.344,97.0137,97.0137,11.249999999999998,True
+6931,2022-06-24,Mondelez,SMB,19.98,9.3906,9.3906,47.0,False
 6932,2020-07-14,UnitedHealth Group,SMB,13.494,-2.249,-2.249,-16.666666666666668,True
 6933,2020-07-14,UnitedHealth Group,SMB,23.988,-13.993,-13.993,-58.333333333333336,True
 6934,2020-07-14,UnitedHealth Group,SMB,31.984,1.1994,1.1994,3.75,False
@@ -7096,7 +7096,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7096,2022-08-20,Tyson Foods,SMB,146.688,55.008,55.008,37.50000000000001,False
 7097,2022-08-20,Tyson Foods,SMB,276.784,89.9548,89.9548,32.5,False
 7098,2022-08-20,Tyson Foods,SMB,25.32,9.1785,9.1785,36.25,False
-7099,2023-11-07,News Corp.,SMB,318.96,149.9112,149.9112,47.0,False
+7099,2023-11-07,News Corp,SMB,318.96,149.9112,149.9112,47.0,False
 7100,2021-12-26,Aviva,SMB,212.64,99.9408,99.9408,47.0,False
 7101,2020-11-23,Wells Fargo,SMB,23.472,8.802,8.802,37.49999999999999,False
 7102,2022-08-02,Nestle,Strategic,19.648,6.6312,6.6312,33.75,False
@@ -7105,13 +7105,13 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7105,2023-06-20,ConocoPhillips,Strategic,760.116,-43.4352,-43.4352,-5.714285714285714,True
 7106,2023-06-20,ConocoPhillips,Strategic,38.784,7.272,7.272,18.75,False
 7107,2023-06-20,ConocoPhillips,Strategic,122.328,1.5291,1.5291,1.25,False
-7108,2022-04-20,Mondelez International,SMB,25.98,0.7794,0.7794,3.0,False
-7109,2022-04-20,Mondelez International,SMB,3.28,1.476,1.476,45.0,False
-7110,2022-04-20,Mondelez International,SMB,459.88,13.7964,13.7964,3.0000000000000004,False
-7111,2022-04-20,Mondelez International,SMB,7.76,2.2504,2.2504,28.999999999999996,False
-7112,2022-04-20,Mondelez International,SMB,71.96,17.99,17.99,25.0,False
-7113,2022-04-20,Mondelez International,SMB,54.9,15.372,15.372,28.000000000000004,False
-7114,2022-04-20,Mondelez International,SMB,9.28,3.248,3.248,35.0,False
+7108,2022-04-20,Mondelez,SMB,25.98,0.7794,0.7794,3.0,False
+7109,2022-04-20,Mondelez,SMB,3.28,1.476,1.476,45.0,False
+7110,2022-04-20,Mondelez,SMB,459.88,13.7964,13.7964,3.0000000000000004,False
+7111,2022-04-20,Mondelez,SMB,7.76,2.2504,2.2504,28.999999999999996,False
+7112,2022-04-20,Mondelez,SMB,71.96,17.99,17.99,25.0,False
+7113,2022-04-20,Mondelez,SMB,54.9,15.372,15.372,28.000000000000004,False
+7114,2022-04-20,Mondelez,SMB,9.28,3.248,3.248,35.0,False
 7115,2022-05-06,Sysco,Strategic,1685.88,320.3172,320.3172,19.0,True
 7116,2022-05-06,Sysco,Strategic,5.728,2.0048,2.0048,35.0,False
 7117,2020-10-18,Allianz,SMB,61.96,27.882,27.882,45.0,False
@@ -7178,7 +7178,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7178,2023-05-05,BNP Paribas,Strategic,2.202,-1.5414,-1.5414,-70.0,True
 7179,2023-05-05,BNP Paribas,Strategic,9.396,-7.5168,-7.5168,-80.0,True
 7180,2022-11-15,Amazon,SMB,89.97,25.1916,25.1916,28.000000000000004,False
-7181,2020-01-07,ExxonMobil,Strategic,12.78,5.2398,5.2398,41.0,False
+7181,2020-01-07,Exxon Mobil,Strategic,12.78,5.2398,5.2398,41.0,False
 7182,2022-12-28,Carrefour,SMB,40.0,0.5,0.5,1.25,False
 7183,2023-05-01,Siemens,Enterprise,23.24,7.553,7.553,32.5,False
 7184,2023-04-22,Cisco Systems,SMB,908.82,227.205,227.205,25.0,True
@@ -7218,12 +7218,12 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7218,2021-05-03,Walmart,SMB,62.496,21.8736,21.8736,35.0,False
 7219,2021-05-03,Walmart,SMB,339.96,122.3856,122.3856,36.0,False
 7220,2021-05-03,Walmart,SMB,49.568,17.3488,17.3488,35.0,False
-7221,2023-01-10,Mondelez International,SMB,274.491,-228.7425,-228.7425,-83.33333333333334,True
+7221,2023-01-10,Mondelez,SMB,274.491,-228.7425,-228.7425,-83.33333333333334,True
 7222,2023-01-28,Humana,SMB,137.94,35.8644,35.8644,26.0,False
 7223,2023-09-03,PepsiCo,SMB,40.68,-7.119,-7.119,-17.5,True
-7224,2022-07-15,Mondelez International,SMB,110.376,12.4173,12.4173,11.249999999999998,False
-7225,2022-07-15,Mondelez International,SMB,151.62,50.0346,50.0346,32.99999999999999,False
-7226,2022-07-15,Mondelez International,SMB,30.8,10.164,10.164,32.99999999999999,False
+7224,2022-07-15,Mondelez,SMB,110.376,12.4173,12.4173,11.249999999999998,False
+7225,2022-07-15,Mondelez,SMB,151.62,50.0346,50.0346,32.99999999999999,False
+7226,2022-07-15,Mondelez,SMB,30.8,10.164,10.164,32.99999999999999,False
 7227,2023-02-25,Samsung Electronics,Strategic,123.92,38.725,38.725,31.25,False
 7228,2023-02-25,Samsung Electronics,Strategic,1319.8,214.4675,214.4675,16.25,True
 7229,2020-07-20,Goldman Sachs Group,SMB,89.712,30.2778,30.2778,33.75,False
@@ -7272,8 +7272,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7272,2022-09-17,AT&T,Strategic,17.48,4.5448,4.5448,26.0,False
 7273,2022-10-11,Aviva,Strategic,20.608,-4.3792,-4.3792,-21.25,True
 7274,2022-10-11,Aviva,Strategic,4.095,-2.73,-2.73,-66.66666666666667,True
-7275,2021-11-13,ExxonMobil,Enterprise,339.96,42.495,42.495,12.5,False
-7276,2021-11-13,ExxonMobil,Enterprise,63.98,21.7532,21.7532,34.0,False
+7275,2021-11-13,Exxon Mobil,Enterprise,339.96,42.495,42.495,12.5,False
+7276,2021-11-13,Exxon Mobil,Enterprise,63.98,21.7532,21.7532,34.0,False
 7277,2020-11-02,Huawei,Enterprise,799.92,239.976,239.976,30.0,True
 7278,2022-07-20,Boeing,Enterprise,35.984,4.498,4.498,12.5,False
 7279,2022-07-20,Boeing,Enterprise,389.97,132.5898,132.5898,34.0,False
@@ -7292,7 +7292,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7292,2022-01-30,Aetna,SMB,26.01,12.2247,12.2247,47.0,False
 7293,2023-12-05,Alphabet,SMB,649.0,-272.58,-272.58,-42.0,True
 7294,2022-01-23,Daimler,SMB,59.99,21.5964,21.5964,36.0,False
-7295,2021-05-26,Mondelez International,SMB,20.24,7.8936,7.8936,39.0,False
+7295,2021-05-26,Mondelez,SMB,20.24,7.8936,7.8936,39.0,False
 7296,2020-05-04,Airbus,SMB,37.84,2.838,2.838,7.5,False
 7297,2020-05-04,Airbus,SMB,5.472,1.8468,1.8468,33.75,False
 7298,2021-02-10,Allianz,Strategic,77.24,7.724,7.724,10.0,False
@@ -7331,8 +7331,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7331,2022-11-13,Engie,Strategic,22.752,-8.532,-8.532,-37.5,True
 7332,2023-10-27,Boeing,Strategic,61.542,-13.3341,-13.3341,-21.666666666666664,True
 7333,2023-10-27,Boeing,Strategic,81.438,-65.1504,-65.1504,-80.0,True
-7334,2021-04-11,Mondelez International,SMB,67.36,10.104,10.104,15.0,False
-7335,2021-04-11,Mondelez International,SMB,54.528,14.3136,14.3136,26.25,False
+7334,2021-04-11,Mondelez,SMB,67.36,10.104,10.104,15.0,False
+7335,2021-04-11,Mondelez,SMB,54.528,14.3136,14.3136,26.25,False
 7336,2021-12-25,Intel,SMB,843.9,371.316,371.316,44.0,True
 7337,2021-12-25,Intel,SMB,449.568,56.196,56.196,12.5,False
 7338,2023-09-22,BNP Paribas,Strategic,15.51,3.8775,3.8775,25.0,False
@@ -7358,9 +7358,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7358,2022-10-10,Cisco Systems,Enterprise,169.568,0.0,0.0,0.0,False
 7359,2020-12-30,Safeway,Strategic,251.964,-50.3928,-50.3928,-20.0,True
 7360,2020-12-30,Safeway,Strategic,523.764,-192.0468,-192.0468,-36.666666666666664,True
-7361,2022-04-13,Mondelez International,SMB,19.44,9.3312,9.3312,48.00000000000001,False
-7362,2022-04-13,Mondelez International,SMB,194.352,-36.441,-36.441,-18.75,True
-7363,2022-04-13,Mondelez International,SMB,36.624,13.734,13.734,37.5,False
+7361,2022-04-13,Mondelez,SMB,19.44,9.3312,9.3312,48.00000000000001,False
+7362,2022-04-13,Mondelez,SMB,194.352,-36.441,-36.441,-18.75,True
+7363,2022-04-13,Mondelez,SMB,36.624,13.734,13.734,37.5,False
 7364,2022-11-29,Wells Fargo,Strategic,340.182,-73.7061,-73.7061,-21.666666666666668,True
 7365,2022-11-29,Wells Fargo,Strategic,12.672,2.6928,2.6928,21.25,False
 7366,2022-11-29,Wells Fargo,Strategic,6.888,-5.0512,-5.0512,-73.33333333333333,True
@@ -7425,11 +7425,11 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7425,2023-04-11,Johnson & Johnson,SMB,36.672,6.4176,6.4176,17.5,False
 7426,2022-06-26,Sprint Nextel,SMB,85.246,-6.089,-6.089,-7.142857142857144,True
 7427,2022-06-26,Sprint Nextel,SMB,32.712,-26.1696,-26.1696,-80.0,True
-7428,2020-03-17,Mondelez International,Strategic,11.43,5.3721,5.3721,47.0,False
-7429,2020-03-17,Mondelez International,Strategic,30.44,14.9156,14.9156,49.0,False
-7430,2020-03-17,Mondelez International,Strategic,12.96,6.3504,6.3504,48.99999999999999,False
-7431,2020-03-17,Mondelez International,Strategic,16.0,7.68,7.68,48.0,False
-7432,2020-03-17,Mondelez International,Strategic,32.67,8.4942,8.4942,25.999999999999996,False
+7428,2020-03-17,Mondelez,Strategic,11.43,5.3721,5.3721,47.0,False
+7429,2020-03-17,Mondelez,Strategic,30.44,14.9156,14.9156,49.0,False
+7430,2020-03-17,Mondelez,Strategic,12.96,6.3504,6.3504,48.99999999999999,False
+7431,2020-03-17,Mondelez,Strategic,16.0,7.68,7.68,48.0,False
+7432,2020-03-17,Mondelez,Strategic,32.67,8.4942,8.4942,25.999999999999996,False
 7433,2020-08-09,Goldman Sachs Group,SMB,4.464,-0.9486,-0.9486,-21.249999999999996,True
 7434,2020-08-09,Goldman Sachs Group,SMB,9.345,-6.5415,-6.5415,-70.0,True
 7435,2021-07-26,Mitsubishi,Strategic,9.144,3.0861,3.0861,33.75,False
@@ -7502,7 +7502,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7502,2023-07-15,Bank of America,SMB,470.376,52.9173,52.9173,11.25,False
 7503,2023-03-31,Johnson & Johnson,SMB,6.08,2.0672,2.0672,34.0,False
 7504,2023-03-31,Johnson & Johnson,SMB,164.792,18.5391,18.5391,11.25,False
-7505,2022-01-31,ExxonMobil,Strategic,23.36,11.68,11.68,50.0,False
+7505,2022-01-31,Exxon Mobil,Strategic,23.36,11.68,11.68,50.0,False
 7506,2023-06-09,Pfizer,SMB,12.176,-18.8728,-18.8728,-155.0,True
 7507,2020-11-02,Bosch,SMB,46.384,5.2182,5.2182,11.25,False
 7508,2020-11-02,Bosch,SMB,362.92,105.2468,105.2468,28.999999999999996,False
@@ -7730,7 +7730,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7730,2022-09-27,Itochu,Enterprise,431.976,-75.5958,-75.5958,-17.5,True
 7731,2023-06-14,Johnson & Johnson,Enterprise,291.136,-25.4744,-25.4744,-8.75,True
 7732,2023-09-19,Nissan Motor,Enterprise,114.848,35.89,35.89,31.25,False
-7733,2023-06-03,ExxonMobil,SMB,10.688,3.7408,3.7408,35.0,False
+7733,2023-06-03,Exxon Mobil,SMB,10.688,3.7408,3.7408,35.0,False
 7734,2022-05-16,Engie,SMB,15.232,5.5216,5.5216,36.25000000000001,False
 7735,2023-09-16,Oracle,SMB,12.42,5.2164,5.2164,42.00000000000001,False
 7736,2022-08-23,McKesson,Strategic,19.44,9.3312,9.3312,48.00000000000001,False
@@ -7788,7 +7788,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 7788,2022-05-18,Allianz,SMB,7.896,2.4675,2.4675,31.25,False
 7789,2022-05-18,Allianz,SMB,22.608,-10.1736,-10.1736,-45.0,True
 7790,2022-05-18,Allianz,SMB,30.528,9.54,9.54,31.25,False
-7791,2023-09-20,News Corp.,Enterprise,4.842,-3.3894,-3.3894,-70.0,True
+7791,2023-09-20,News Corp,Enterprise,4.842,-3.3894,-3.3894,-70.0,True
 7792,2022-12-20,Nissan Motor,Strategic,1.8,-2.88,-2.88,-160.0,True
 7793,2023-10-13,AT&T,Strategic,39.984,-1.4994,-1.4994,-3.75,True
 7794,2021-12-12,General Motors,Strategic,32.4,15.876,15.876,49.0,False
@@ -8089,7 +8089,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8089,2021-07-10,Boeing,SMB,39.92,12.974,12.974,32.5,False
 8090,2021-08-07,Chevron,Strategic,77.58,20.1708,20.1708,26.0,False
 8091,2020-12-07,Caterpillar,Enterprise,269.36,70.0336,70.0336,26.0,False
-8092,2021-12-10,News Corp.,SMB,5.76,2.8224,2.8224,49.00000000000001,False
+8092,2021-12-10,News Corp,SMB,5.76,2.8224,2.8224,49.00000000000001,False
 8093,2023-11-09,FedEx,Enterprise,109.9,32.97,32.97,30.0,False
 8094,2023-07-28,PepsiCo,SMB,23.88,10.5072,10.5072,44.0,False
 8095,2023-07-28,PepsiCo,SMB,26.2,12.052,12.052,46.0,False
@@ -8149,16 +8149,16 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8149,2022-12-28,Home Depot,Enterprise,20.16,9.8784,9.8784,48.99999999999999,False
 8150,2020-01-27,Siemens,Strategic,10.68,5.0196,5.0196,47.0,False
 8151,2020-01-27,Siemens,Strategic,141.96,39.7488,39.7488,28.000000000000004,False
-8152,2023-03-24,Mondelez International,SMB,32.48,4.872,4.872,15.000000000000002,False
-8153,2023-03-24,Mondelez International,SMB,20.04,9.6192,9.6192,48.0,False
-8154,2023-03-24,Mondelez International,SMB,13999.96,6719.9808,6719.9808,48.00000000000001,True
+8152,2023-03-24,Mondelez,SMB,32.48,4.872,4.872,15.000000000000002,False
+8153,2023-03-24,Mondelez,SMB,20.04,9.6192,9.6192,48.0,False
+8154,2023-03-24,Mondelez,SMB,13999.96,6719.9808,6719.9808,48.00000000000001,True
 8155,2023-03-21,Goldman Sachs Group,SMB,238.0,38.08,38.08,16.0,False
 8156,2023-03-21,Goldman Sachs Group,SMB,61.96,27.882,27.882,45.0,False
 8157,2022-10-05,Apple,SMB,239.372,-23.9372,-23.9372,-10.0,True
 8158,2022-11-19,Lowes,SMB,595.0,95.2,95.2,16.0,False
 8159,2023-12-27,Berkshire Hathaway,Strategic,16.032,5.6112,5.6112,35.0,False
 8160,2022-03-10,Philip Morris International,Enterprise,199.75,87.89,87.89,44.0,False
-8161,2022-02-16,ExxonMobil,SMB,227.96,36.4736,36.4736,15.999999999999998,False
+8161,2022-02-16,Exxon Mobil,SMB,227.96,36.4736,36.4736,15.999999999999998,False
 8162,2021-09-28,Costco Wholesale,SMB,293.52,76.3152,76.3152,26.0,False
 8163,2021-09-28,Costco Wholesale,SMB,307.98,89.3142,89.3142,28.999999999999996,False
 8164,2021-11-02,Oracle,SMB,96.96,33.936,33.936,35.0,False
@@ -8291,8 +8291,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8291,2020-08-12,Sony,Enterprise,5.552,-1.041,-1.041,-18.75,True
 8292,2020-08-12,Sony,Enterprise,2.952,0.9963,0.9963,33.75,False
 8293,2021-12-11,CVS Health,SMB,10.332,-7.5768,-7.5768,-73.33333333333333,True
-8294,2023-11-04,ExxonMobil,Strategic,18.368,5.9696,5.9696,32.5,False
-8295,2023-03-14,News Corp.,SMB,299.9,74.975,74.975,25.0,False
+8294,2023-11-04,Exxon Mobil,Strategic,18.368,5.9696,5.9696,32.5,False
+8295,2023-03-14,News Corp,SMB,299.9,74.975,74.975,25.0,False
 8296,2022-05-31,Sprint Nextel,Strategic,26.55,12.744,12.744,48.0,False
 8297,2022-05-31,Sprint Nextel,Strategic,111.98,26.8752,26.8752,24.0,False
 8298,2021-07-05,Caterpillar,Strategic,4.928,0.7392,0.7392,15.0,False
@@ -8380,7 +8380,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8380,2021-11-12,Fannie Mae,Strategic,223.888,69.965,69.965,31.25,False
 8381,2020-09-09,Comcast,SMB,10.896,3.405,3.405,31.249999999999993,False
 8382,2022-03-18,Honda Motor,SMB,84.784,-20.1362,-20.1362,-23.749999999999996,True
-8383,2022-02-08,Mondelez International,Strategic,241.5,0.0,0.0,0.0,False
+8383,2022-02-08,Mondelez,Strategic,241.5,0.0,0.0,0.0,False
 8384,2022-11-27,Carrefour,Enterprise,59.97,14.9925,14.9925,25.0,False
 8385,2022-11-27,Carrefour,Enterprise,13.36,6.4128,6.4128,48.0,False
 8386,2023-09-05,Prudential Financial,Strategic,11.808,4.1328,4.1328,35.0,False
@@ -8429,14 +8429,14 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8429,2023-11-13,Ford Motor,Strategic,62.352,-10.9116,-10.9116,-17.5,True
 8430,2022-12-20,Walmart,SMB,303.92,-30.392,-30.392,-10.0,True
 8431,2020-03-30,Airbus,SMB,129.3,6.465,6.465,5.0,False
-8432,2023-11-09,Mondelez International,Strategic,274.2,112.422,112.422,41.0,False
+8432,2023-11-09,Mondelez,Strategic,274.2,112.422,112.422,41.0,False
 8433,2020-09-14,Marathon Petroleum,Strategic,6.048,-1.3608,-1.3608,-22.5,True
 8434,2020-09-14,Marathon Petroleum,Strategic,6.848,2.14,2.14,31.25,False
 8435,2020-09-14,Marathon Petroleum,Strategic,9.96,-6.723,-6.723,-67.5,True
 8436,2020-09-14,Marathon Petroleum,Strategic,8.552,-13.6832,-13.6832,-160.0,True
 8437,2021-09-20,PepsiCo,SMB,45.584,16.5242,16.5242,36.25,False
 8438,2021-12-10,Carrefour,SMB,25.488,4.4604,4.4604,17.5,False
-8439,2020-05-28,Mondelez International,SMB,136.96,51.36,51.36,37.5,False
+8439,2020-05-28,Mondelez,SMB,136.96,51.36,51.36,37.5,False
 8440,2023-03-15,Philip Morris International,Strategic,49.616,4.9616,4.9616,10.0,False
 8441,2022-12-09,Toyota Motor,Enterprise,10.584,3.4398,3.4398,32.5,False
 8442,2023-05-07,BNP Paribas,SMB,84.416,27.4352,27.4352,32.5,False
@@ -8460,7 +8460,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8460,2020-08-25,AmerisourceBergen,SMB,12.384,-19.8144,-19.8144,-160.0,True
 8461,2020-08-30,Home Depot,SMB,25.3,11.891,11.891,47.0,False
 8462,2020-08-30,Home Depot,SMB,95.94,9.594,9.594,10.0,False
-8463,2021-09-03,Mondelez International,SMB,7.5,3.6,3.6,48.00000000000001,False
+8463,2021-09-03,Mondelez,SMB,7.5,3.6,3.6,48.00000000000001,False
 8464,2020-03-28,Glencore,Enterprise,302.376,22.6782,22.6782,7.500000000000001,False
 8465,2021-05-10,Intel,SMB,46.688,-2.918,-2.918,-6.25,True
 8466,2021-04-09,PepsiCo,SMB,17.94,3.0498,3.0498,17.0,False
@@ -8582,7 +8582,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8582,2020-05-20,Walt Disney,Strategic,10.368,3.6288,3.6288,35.0,False
 8583,2020-05-20,Walt Disney,Strategic,20.784,-3.6372,-3.6372,-17.5,True
 8584,2020-05-20,Walt Disney,Strategic,66.96,-13.392,-13.392,-20.0,True
-8585,2020-02-05,Mondelez International,Strategic,17.248,6.0368,6.0368,35.0,False
+8585,2020-02-05,Mondelez,Strategic,17.248,6.0368,6.0368,35.0,False
 8586,2023-12-10,Goldman Sachs Group,SMB,11.088,-8.1312,-8.1312,-73.33333333333334,True
 8587,2023-07-12,Berkshire Hathaway,Strategic,1287.45,244.6155,244.6155,19.0,True
 8588,2023-07-12,Berkshire Hathaway,Strategic,168.1,43.706,43.706,26.0,False
@@ -8714,13 +8714,13 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8714,2023-07-12,PepsiCo,Strategic,71.952,5.3964,5.3964,7.5,False
 8715,2023-07-12,PepsiCo,Strategic,29.8,9.3125,9.3125,31.25,False
 8716,2023-11-17,Volkswagen,Strategic,1.824,-1.3984,-1.3984,-76.66666666666667,True
-8717,2022-06-13,ExxonMobil,Enterprise,64.384,-160.96,-160.96,-250.0,True
-8718,2022-06-13,ExxonMobil,Enterprise,6.984,-4.5396,-4.5396,-65.0,True
-8719,2022-06-13,ExxonMobil,Enterprise,11.264,3.9424,3.9424,35.0,False
-8720,2022-06-13,ExxonMobil,Enterprise,15.552,5.6376,5.6376,36.25,False
-8721,2022-06-13,ExxonMobil,Enterprise,379.372,-119.2312,-119.2312,-31.428571428571427,True
-8722,2022-06-13,ExxonMobil,Enterprise,67.536,6.7536,6.7536,10.0,False
-8723,2022-06-13,ExxonMobil,Enterprise,1.524,-2.667,-2.667,-174.99999999999997,True
+8717,2022-06-13,Exxon Mobil,Enterprise,64.384,-160.96,-160.96,-250.0,True
+8718,2022-06-13,Exxon Mobil,Enterprise,6.984,-4.5396,-4.5396,-65.0,True
+8719,2022-06-13,Exxon Mobil,Enterprise,11.264,3.9424,3.9424,35.0,False
+8720,2022-06-13,Exxon Mobil,Enterprise,15.552,5.6376,5.6376,36.25,False
+8721,2022-06-13,Exxon Mobil,Enterprise,379.372,-119.2312,-119.2312,-31.428571428571427,True
+8722,2022-06-13,Exxon Mobil,Enterprise,67.536,6.7536,6.7536,10.0,False
+8723,2022-06-13,Exxon Mobil,Enterprise,1.524,-2.667,-2.667,-174.99999999999997,True
 8724,2022-12-30,Intel,Enterprise,37.408,13.0928,13.0928,35.0,False
 8725,2022-12-30,Intel,Enterprise,25.344,8.8704,8.8704,35.0,False
 8726,2023-03-19,Ford Motor,SMB,46.2,21.252,21.252,46.0,False
@@ -8842,10 +8842,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8842,2022-02-09,Walmart,Strategic,89.97,39.5868,39.5868,43.99999999999999,False
 8843,2022-02-09,Walmart,Strategic,31.86,11.151,11.151,35.0,False
 8844,2020-11-18,Itochu,Strategic,67.15,16.7875,16.7875,25.0,False
-8845,2023-12-19,Mondelez International,SMB,7.236,-6.03,-6.03,-83.33333333333334,True
-8846,2023-12-19,Mondelez International,SMB,4.824,1.7487,1.7487,36.25,False
-8847,2023-12-19,Mondelez International,SMB,91.36,29.692,29.692,32.5,False
-8848,2023-12-19,Mondelez International,SMB,130.112,13.0112,13.0112,10.0,False
+8845,2023-12-19,Mondelez,SMB,7.236,-6.03,-6.03,-83.33333333333334,True
+8846,2023-12-19,Mondelez,SMB,4.824,1.7487,1.7487,36.25,False
+8847,2023-12-19,Mondelez,SMB,91.36,29.692,29.692,32.5,False
+8848,2023-12-19,Mondelez,SMB,130.112,13.0112,13.0112,10.0,False
 8849,2021-07-02,United Parcel Service,Strategic,74.24,8.352,8.352,11.250000000000002,False
 8850,2021-07-02,United Parcel Service,Strategic,159.84,45.954,45.954,28.749999999999996,False
 8851,2021-07-02,United Parcel Service,Strategic,2.892,-2.3136,-2.3136,-80.0,True
@@ -8898,10 +8898,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8898,2022-08-16,Cigna,SMB,37.52,18.0096,18.0096,47.99999999999999,False
 8899,2021-08-07,Panasonic,Strategic,494.97,148.491,148.491,30.0,False
 8900,2021-08-07,Panasonic,Strategic,25.06,11.7782,11.7782,47.0,False
-8901,2022-06-01,Mondelez International,SMB,32.064,-12.8256,-12.8256,-40.0,True
-8902,2022-06-01,Mondelez International,SMB,18.496,6.7048,6.7048,36.25,False
-8903,2022-06-01,Mondelez International,SMB,191.079,-38.2158,-38.2158,-20.0,True
-8904,2022-06-01,Mondelez International,SMB,10.368,3.6288,3.6288,35.0,False
+8901,2022-06-01,Mondelez,SMB,32.064,-12.8256,-12.8256,-40.0,True
+8902,2022-06-01,Mondelez,SMB,18.496,6.7048,6.7048,36.25,False
+8903,2022-06-01,Mondelez,SMB,191.079,-38.2158,-38.2158,-20.0,True
+8904,2022-06-01,Mondelez,SMB,10.368,3.6288,3.6288,35.0,False
 8905,2022-07-02,Philip Morris International,Enterprise,30.53,14.0438,14.0438,46.0,False
 8906,2022-07-02,Philip Morris International,Enterprise,30.84,6.168,6.168,20.0,False
 8907,2022-07-02,Philip Morris International,Enterprise,75.06,33.777,33.777,45.0,False
@@ -8970,7 +8970,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 8970,2023-12-03,Samsung Electronics,Strategic,19.728,1.7262,1.7262,8.75,False
 8971,2023-12-03,Samsung Electronics,Strategic,151.188,-25.198,-25.198,-16.666666666666668,True
 8972,2023-03-25,Engie,SMB,271.764,60.392,60.392,22.222222222222225,False
-8973,2020-11-19,Mondelez International,SMB,47.496,-1.1874,-1.1874,-2.5,True
+8973,2020-11-19,Mondelez,SMB,47.496,-1.1874,-1.1874,-2.5,True
 8974,2023-04-26,Chevron,SMB,344.981,28.4102,28.4102,8.235294117647058,False
 8975,2023-11-24,China National Petroleum,Strategic,36.288,12.7008,12.7008,35.0,False
 8976,2023-11-24,China National Petroleum,Strategic,78.304,29.364,29.364,37.5,False
@@ -9119,8 +9119,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9119,2023-01-20,AmerisourceBergen,SMB,21.696,7.0512,7.0512,32.49999999999999,False
 9120,2022-06-07,Lowes,Enterprise,22.05,10.584,10.584,48.0,False
 9121,2022-06-07,Lowes,Enterprise,99.9,46.953,46.953,47.0,False
-9122,2023-03-19,ExxonMobil,Strategic,90.86,26.3494,26.3494,28.999999999999996,False
-9123,2023-11-25,Mondelez International,SMB,7.78,3.501,3.501,44.99999999999999,False
+9122,2023-03-19,Exxon Mobil,Strategic,90.86,26.3494,26.3494,28.999999999999996,False
+9123,2023-11-25,Mondelez,SMB,7.78,3.501,3.501,44.99999999999999,False
 9124,2022-11-27,Siemens,SMB,78.759,-57.7566,-57.7566,-73.33333333333333,True
 9125,2022-08-19,Glencore,Enterprise,9.552,-3.8208,-3.8208,-40.0,True
 9126,2022-08-19,Glencore,Enterprise,5.344,-2.1376,-2.1376,-40.0,True
@@ -9149,9 +9149,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9149,2022-01-23,CVS Health,Strategic,1564.29,406.7154,406.7154,26.0,True
 9150,2020-06-01,Samsung Electronics,Strategic,138.56,66.5088,66.5088,47.99999999999999,False
 9151,2020-06-01,Samsung Electronics,Strategic,65.52,12.376,12.376,18.88888888888889,False
-9152,2021-09-24,Mondelez International,SMB,14.576,2.3686,2.3686,16.249999999999996,False
-9153,2021-09-24,Mondelez International,SMB,23.2,1.45,1.45,6.25,False
-9154,2021-09-24,Mondelez International,SMB,16.464,1.8522,1.8522,11.250000000000002,False
+9152,2021-09-24,Mondelez,SMB,14.576,2.3686,2.3686,16.249999999999996,False
+9153,2021-09-24,Mondelez,SMB,23.2,1.45,1.45,6.25,False
+9154,2021-09-24,Mondelez,SMB,16.464,1.8522,1.8522,11.250000000000002,False
 9155,2022-08-02,Cigna,SMB,19.312,3.1382,3.1382,16.249999999999996,False
 9156,2020-01-24,Huawei,SMB,40.08,19.2384,19.2384,48.0,False
 9157,2020-08-04,Siemens,Strategic,101.96,27.5292,27.5292,27.0,False
@@ -9215,7 +9215,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9215,2023-10-01,Comcast,Strategic,20.664,6.9741,6.9741,33.75,False
 9216,2022-11-22,Huawei,Strategic,32.4,15.552,15.552,48.0,False
 9217,2023-11-25,UnitedHealth Group,Strategic,13.762,-24.7716,-24.7716,-179.99999999999997,True
-9218,2023-11-15,ExxonMobil,Enterprise,15.28,7.4872,7.4872,49.0,False
+9218,2023-11-15,Exxon Mobil,Enterprise,15.28,7.4872,7.4872,49.0,False
 9219,2021-08-16,Enel,SMB,44.688,3.3516,3.3516,7.5,False
 9220,2021-08-16,Enel,SMB,301.47,-204.9996,-204.9996,-68.0,True
 9221,2023-10-14,State Farm Insurance,SMB,11.07,5.2029,5.2029,47.0,False
@@ -9236,7 +9236,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9236,2022-09-03,Alphabet,SMB,18.69,5.2332,5.2332,27.999999999999996,False
 9237,2022-09-03,Alphabet,SMB,568.728,28.4364,28.4364,5.0,False
 9238,2022-09-03,Alphabet,SMB,7.312,2.5592,2.5592,35.0,False
-9239,2023-02-12,Mondelez International,SMB,147.568,-3.6892,-3.6892,-2.5,True
+9239,2023-02-12,Mondelez,SMB,147.568,-3.6892,-3.6892,-2.5,True
 9240,2023-10-28,Allianz,Strategic,56.784,20.5842,20.5842,36.25,False
 9241,2023-10-28,Allianz,Strategic,5.607,-3.9249,-3.9249,-70.0,True
 9242,2023-10-28,Allianz,Strategic,6.576,0.5754,0.5754,8.75,False
@@ -9283,7 +9283,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9283,2022-12-31,Aetna,SMB,72.224,25.2784,25.2784,35.0,False
 9284,2023-09-03,Allianz,SMB,11.696,3.9474,3.9474,33.75,False
 9285,2020-11-18,Amazon,Strategic,392.94,43.2234,43.2234,11.0,False
-9286,2021-11-21,Mondelez International,SMB,18.176,4.7712,4.7712,26.250000000000007,False
+9286,2021-11-21,Mondelez,SMB,18.176,4.7712,4.7712,26.250000000000007,False
 9287,2023-06-20,Kroger,Enterprise,6.888,-11.0208,-11.0208,-160.0,True
 9288,2023-06-20,Kroger,Enterprise,457.485,-84.9615,-84.9615,-18.571428571428573,True
 9289,2023-12-01,Cisco Systems,SMB,1079.316,-15.4188,-15.4188,-1.4285714285714286,True
@@ -9384,10 +9384,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9384,2020-12-23,Goldman Sachs Group,SMB,83.92,-1.049,-1.049,-1.25,True
 9385,2023-08-12,FedEx,Enterprise,25.92,12.4416,12.4416,47.99999999999999,False
 9386,2023-08-28,Morgan Stanley,SMB,120.576,33.1584,33.1584,27.500000000000004,False
-9387,2023-01-20,News Corp.,SMB,79.92,37.5624,37.5624,47.0,False
-9388,2023-01-20,News Corp.,SMB,12.28,5.7716,5.7716,47.0,False
-9389,2023-01-20,News Corp.,SMB,542.94,152.0232,152.0232,27.999999999999996,False
-9390,2023-01-20,News Corp.,SMB,2.04,0.9588,0.9588,47.0,False
+9387,2023-01-20,News Corp,SMB,79.92,37.5624,37.5624,47.0,False
+9388,2023-01-20,News Corp,SMB,12.28,5.7716,5.7716,47.0,False
+9389,2023-01-20,News Corp,SMB,542.94,152.0232,152.0232,27.999999999999996,False
+9390,2023-01-20,News Corp,SMB,2.04,0.9588,0.9588,47.0,False
 9391,2021-06-19,Walt Disney,Enterprise,228.92,14.3075,14.3075,6.25,False
 9392,2023-03-14,CVS Health,Strategic,7.992,2.5974,2.5974,32.5,False
 9393,2021-10-25,McKesson,Strategic,582.336,-29.1168,-29.1168,-5.0,True
@@ -9425,7 +9425,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9425,2020-07-23,Ford Motor,Strategic,45.0,4.95,4.95,11.0,False
 9426,2020-09-12,Allianz,SMB,3785.292,420.588,420.588,11.111111111111112,True
 9427,2022-09-16,Fannie Mae,SMB,35.4,13.452,13.452,38.0,False
-9428,2020-11-27,ExxonMobil,Strategic,199.9,39.98,39.98,20.0,False
+9428,2020-11-27,Exxon Mobil,Strategic,199.9,39.98,39.98,20.0,False
 9429,2020-05-11,Tyson Foods,Strategic,1212.96,-69.312,-69.312,-5.714285714285714,True
 9430,2021-08-28,Allianz,Strategic,1099.96,82.497,82.497,7.5,True
 9431,2021-08-28,Allianz,Strategic,103.481,-16.2613,-16.2613,-15.714285714285714,True
@@ -9458,7 +9458,7 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9458,2023-05-28,China National Petroleum,Strategic,12.06,-10.05,-10.05,-83.33333333333334,True
 9459,2020-10-09,Wells Fargo,SMB,144.6,41.934,41.934,28.999999999999996,False
 9460,2020-10-09,Wells Fargo,SMB,15.992,-2.9985,-2.9985,-18.749999999999996,True
-9461,2020-11-17,News Corp.,Enterprise,34.44,17.22,17.22,50.0,False
+9461,2020-11-17,News Corp,Enterprise,34.44,17.22,17.22,50.0,False
 9462,2020-10-19,Philip Morris International,Enterprise,321.552,20.097,20.097,6.25,False
 9463,2023-11-26,Morgan Stanley,Strategic,701.96,168.4704,168.4704,24.0,False
 9464,2020-02-28,Coca-Cola,SMB,19.456,3.4048,3.4048,17.5,False
@@ -9504,10 +9504,10 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9504,2022-04-23,Anthem,SMB,2.88,0.8064,0.8064,28.000000000000004,False
 9505,2022-10-15,Allstate,Strategic,1091.93,272.9825,272.9825,25.0,True
 9506,2022-10-15,Allstate,Strategic,111.96,54.8604,54.8604,49.0,False
-9507,2020-04-05,Mondelez International,SMB,26.7,7.476,7.476,28.000000000000004,False
-9508,2020-04-05,Mondelez International,SMB,40.2,18.09,18.09,44.99999999999999,False
-9509,2020-04-05,Mondelez International,SMB,13.89,4.5837,4.5837,33.0,False
-9510,2020-04-05,Mondelez International,SMB,689.82,20.6946,20.6946,3.0,False
+9507,2020-04-05,Mondelez,SMB,26.7,7.476,7.476,28.000000000000004,False
+9508,2020-04-05,Mondelez,SMB,40.2,18.09,18.09,44.99999999999999,False
+9509,2020-04-05,Mondelez,SMB,13.89,4.5837,4.5837,33.0,False
+9510,2020-04-05,Mondelez,SMB,689.82,20.6946,20.6946,3.0,False
 9511,2022-08-07,ConocoPhillips,SMB,38.34,15.7194,15.7194,41.0,False
 9512,2020-12-14,HSBC Holdings,Strategic,9.264,-13.896,-13.896,-150.00000000000003,True
 9513,2023-05-31,Ford Motor,SMB,204.6664,-6.0196,-6.0196,-2.941176470588235,True
@@ -9724,9 +9724,9 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9724,2020-12-22,Johnson & Johnson,Enterprise,296.712,100.1403,100.1403,33.75,False
 9725,2021-12-05,Aetna,SMB,12.224,4.4312,4.4312,36.24999999999999,False
 9726,2023-09-18,Apple,SMB,89.97,37.7874,37.7874,42.0,False
-9727,2023-12-03,Mondelez International,SMB,286.86,80.3208,80.3208,28.000000000000004,False
-9728,2023-12-03,Mondelez International,SMB,979.95,284.1855,284.1855,28.999999999999996,True
-9729,2023-12-03,Mondelez International,SMB,4.36,0.1744,0.1744,3.9999999999999996,False
+9727,2023-12-03,Mondelez,SMB,286.86,80.3208,80.3208,28.000000000000004,False
+9728,2023-12-03,Mondelez,SMB,979.95,284.1855,284.1855,28.999999999999996,True
+9729,2023-12-03,Mondelez,SMB,4.36,0.1744,0.1744,3.9999999999999996,False
 9730,2020-09-29,Sony,SMB,10.048,3.14,3.14,31.25,False
 9731,2020-09-29,Sony,SMB,807.75,153.4725,153.4725,19.0,True
 9732,2023-11-15,AmerisourceBergen,SMB,34.24,9.9296,9.9296,28.999999999999996,False
@@ -9743,8 +9743,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9743,2023-11-29,Prudential Financial,SMB,62.65,29.4455,29.4455,47.0,False
 9744,2022-06-17,Costco Wholesale,SMB,9.45,4.536,4.536,48.0,False
 9745,2023-01-22,Valero Energy,SMB,268.576,90.6444,90.6444,33.75,False
-9746,2023-11-25,Mondelez International,SMB,364.08,9.102,9.102,2.5,False
-9747,2023-11-25,Mondelez International,SMB,71.088,-1.7772,-1.7772,-2.5,True
+9746,2023-11-25,Mondelez,SMB,364.08,9.102,9.102,2.5,False
+9747,2023-11-25,Mondelez,SMB,71.088,-1.7772,-1.7772,-2.5,True
 9748,2020-11-11,BNP Paribas,SMB,10.984,-7.9634,-7.9634,-72.5,True
 9749,2020-11-11,BNP Paribas,SMB,797.944,-56.996,-56.996,-7.142857142857144,True
 9750,2022-03-05,Pfizer,Strategic,159.98,57.5928,57.5928,36.0,False
@@ -9959,8 +9959,8 @@ source_row_id,record_date,entity_name,segment,primary_metric,profit_or_status,pr
 9959,2020-11-11,Intel,Enterprise,7.3,2.19,2.19,30.0,False
 9960,2023-10-07,Airbus,SMB,9.344,1.8688,1.8688,20.0,False
 9961,2023-09-17,State Farm Insurance,Enterprise,18.0,3.24,3.24,18.000000000000004,False
-9962,2021-03-19,News Corp.,Enterprise,65.584,23.7742,23.7742,36.25,False
-9963,2021-03-19,News Corp.,Enterprise,383.4656,-67.6704,-67.6704,-17.647058823529413,True
+9962,2021-03-19,News Corp,Enterprise,65.584,23.7742,23.7742,36.25,False
+9963,2021-03-19,News Corp,Enterprise,383.4656,-67.6704,-67.6704,-17.647058823529413,True
 9964,2021-07-26,Ford Motor,SMB,10.368,3.6288,3.6288,35.0,False
 9965,2022-12-06,United Parcel Service,Strategic,13.4,6.432,6.432,48.00000000000001,False
 9966,2022-12-06,United Parcel Service,Strategic,4.98,2.3406,2.3406,46.99999999999999,False

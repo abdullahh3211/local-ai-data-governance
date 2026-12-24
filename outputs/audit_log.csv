@@ -4,8 +4,9 @@ SCHEMA_MAPPING:entity_name,Customer,entity_name,The 'record_date' column is mapp
 SCHEMA_MAPPING:segment,Segment,segment,The 'record_date' column is mapped to 'Order Date' as it represents the date of the order. The 'entity_name' column is mapped to 'Customer' as it represents the primary entity. The 'segment' column is mapped to 'Segment' as it represents the business segment or category. The 'primary_metric' column is mapped to 'Sales' as it represents the primary numeric revenue metric. The 'profit_or_status' column is mapped to 'Profit' as it represents the profit or status.
 SCHEMA_MAPPING:primary_metric,Sales,primary_metric,The 'record_date' column is mapped to 'Order Date' as it represents the date of the order. The 'entity_name' column is mapped to 'Customer' as it represents the primary entity. The 'segment' column is mapped to 'Segment' as it represents the business segment or category. The 'primary_metric' column is mapped to 'Sales' as it represents the primary numeric revenue metric. The 'profit_or_status' column is mapped to 'Profit' as it represents the profit or status.
 SCHEMA_MAPPING:profit_or_status,Profit,profit_or_status,The 'record_date' column is mapped to 'Order Date' as it represents the date of the order. The 'entity_name' column is mapped to 'Customer' as it represents the primary entity. The 'segment' column is mapped to 'Segment' as it represents the business segment or category. The 'primary_metric' column is mapped to 'Sales' as it represents the primary numeric revenue metric. The 'profit_or_status' column is mapped to 'Profit' as it represents the profit or status.
-entity_name,Bank of America Corp.,Bank of America,Removed unnecessary suffix
-entity_name,Exxon Mobil,ExxonMobil,Removed inconsistent legal suffix
-entity_name,J.P. Morgan Chase & Co.,J.P. Morgan Chase,Removed unnecessary suffix
-entity_name,State Farm Insurance Cos.,State Farm Insurance,Removed unnecessary suffix
+entity_name,Bank of America Corp.,Bank of America,Removed unnecessary corporate suffix
+entity_name,J.P. Morgan Chase & Co.,J.P. Morgan Chase,Removed unnecessary corporate suffix
+entity_name,Mondelez International,Mondelez,Removed unnecessary words
+entity_name,News Corp.,News Corp,Added space for consistency
+entity_name,State Farm Insurance Cos.,State Farm Insurance,Removed unnecessary words
 ALL_COLUMNS,1 duplicate rows,DEDUPLICATED,Removed exact duplicate records across universal schema keys

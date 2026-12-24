@@ -14,8 +14,8 @@ All data ingestion, entity standardization, schema mapping, and narrative genera
 Input CSV (any schema)
    │
    ▼
-[1] Local Ollama LLM (http://localhost:11434) + Pydantic Validation
-    ├── Auto-detects installed model (/api/tags -> llama3.1:8b)
+[1] Local Ollama LLM (running on localhost) + Pydantic Validation
+    ├── Auto-detects installed model
     ├── Dynamically maps CSV columns -> Universal Schema
     │   (record_date, entity_name, segment, primary_metric, profit_or_status)
     └── Standardizes inconsistent entity names in deduplicated batches
@@ -27,7 +27,7 @@ Input CSV (any schema)
     └── Logs every transformation to AI Audit Log
    │
    ▼
-[3] PostgreSQL Warehouse (localhost:5432 / ai_data_governance)
+[3] PostgreSQL Warehouse (running on localhost / ai_data_governance)
     ├── clean_records        (9,993 standardized rows)
     ├── ai_audit_log         (column_name, original_value, cleaned_value, reason)
     └── universal_kpi_view   (monthly & segment KPI analytical view)
@@ -101,8 +101,8 @@ Executed against `SaaS-Sales.csv` (9,994 raw lines → **9,993** deduplicated re
 
 ### Prerequisites
 - Python 3.10+
-- PostgreSQL running on `localhost:5432` (uses current macOS `$USER`, no password)
-- [Ollama](https://ollama.com/) running on `http://localhost:11434` with at least one local model (e.g., `ollama pull llama3.1:8b`)
+- PostgreSQL running on localhost
+- [Ollama](https://ollama.com/) running on localhost with at least one local model (e.g., `ollama pull llama3.1:8b`)
 
 ### Setup & Run
 

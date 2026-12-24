@@ -87,6 +87,7 @@ def _ollama_generate(
     base_url: str = OLLAMA_BASE_URL,
     json_mode: bool = True,
     temperature: float = 0.0,
+    num_predict: int = 1024,
     timeout: int = 120,
 ) -> str:
     """Call Ollama /api/generate endpoint locally."""
@@ -94,7 +95,8 @@ def _ollama_generate(
         "model": model,
         "prompt": prompt,
         "stream": False,
-        "options": {"temperature": temperature},
+        "keep_alive": "10m",
+        "options": {"temperature": temperature, "num_predict": num_predict},
     }
     if json_mode:
         payload["format"] = "json"
@@ -154,7 +156,7 @@ def standardize_entities_with_llm(
     unique_entities: list[str],
     model: str,
     base_url: str = OLLAMA_BASE_URL,
-    batch_size: int = 25,
+    batch_size: int = 60,
 ) -> list[EntityStandardizationItem]:
     """Standardize entity names in batches using local Ollama + Pydantic validation."""
     results: list[EntityStandardizationItem] = []
@@ -162,19 +164,19 @@ def standardize_entities_with_llm(
     for i in range(0, len(unique_entities), batch_size):
         batch = unique_entities[i : i + batch_size]
         prompt = f"""You are a data governance steward standardizing organization and entity names.
-For each input entity name below, return its canonical, clean, standardized name:
-- Remove inconsistent legal suffixes where appropriate (e.g., "Bank of America Corp." -> "Bank of America", "Coca-Cola Co." -> "Coca-Cola", "AT&T Inc." -> "AT&T", "Walt Disney Co." -> "Walt Disney") unless the suffix is essential to distinguish the brand.
+Review the input entity names below and ONLY include entities that need standardization:
+- Remove inconsistent legal suffixes where appropriate (e.g., "Bank of America Corp." -> "Bank of America", "Coca-Cola Co." -> "Coca-Cola", "AT&T Inc." -> "AT&T", "Walt Disney Co." -> "Walt Disney") unless essential to distinguish the brand.
 - Fix stray whitespace, casing, or punctuation inconsistencies.
-- If the name is already clean and canonical, keep cleaned_value identical to original_value and state "Already canonical" in reason.
+- OMIT any entity that is already clean and canonical to keep output minimal.
 
 Input entities:
 {json.dumps(batch)}
 
-Return ONLY a valid JSON object with key "mappings" containing a list of objects, each with exact keys:
+Return ONLY a valid JSON object with key "mappings" containing a list of objects (only for changed entities), each with exact keys:
 "original_value", "cleaned_value", "reason"."""
 
         try:
-            raw = _ollama_generate(prompt, model=model, base_url=base_url, json_mode=True, timeout=180)
+            raw = _ollama_generate(prompt, model=model, base_url=base_url, json_mode=True, num_predict=1024, timeout=180)
             parsed = _extract_json_block(raw)
             validated = EntityStandardizationBatch.model_validate(parsed)
 
@@ -240,7 +242,7 @@ Write a clear, concise Markdown report titled "# Executive Data Governance & Ana
 4. Strategic Recommendations & Anomaly Watchouts"""
 
     try:
-        return _ollama_generate(prompt, model=model, base_url=base_url, json_mode=False, temperature=0.2, timeout=180)
+        return _ollama_generate(prompt, model=model, base_url=base_url, json_mode=False, temperature=0.2, num_predict=450, timeout=180)
     except Exception as exc:
         return (
             "# Executive Data Governance & Analytics Summary\n\n"
