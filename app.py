@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 from pathlib import Path
+import tempfile
 import warnings
 
 import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+from main import run_pipeline
 from src.database import get_connection
 
 
@@ -36,19 +38,64 @@ def load_live_data() -> tuple[pd.DataFrame, pd.DataFrame]:
     return kpi_df, audit_df
 
 
+def _render_ingest_sidebar() -> None:
+    """Allow users to upload any CSV or point to a local CSV path and run the pipeline."""
+    st.sidebar.header("📂 Ingest New CSV")
+    uploaded_file = st.sidebar.file_uploader("Upload a CSV dataset", type=["csv"])
+    custom_path = st.sidebar.text_input(
+        "Or enter local CSV path",
+        value="",
+        placeholder="/path/to/dataset.csv",
+    )
+
+    if st.sidebar.button("🚀 Run AI Governance Pipeline", use_container_width=True):
+        target_path: str | None = None
+        temp_file_path: Path | None = None
+
+        if uploaded_file is not None:
+            with tempfile.NamedTemporaryFile(delete=False, suffix=".csv") as tmp:
+                tmp.write(uploaded_file.getbuffer())
+                temp_file_path = Path(tmp.name)
+            target_path = str(temp_file_path)
+        elif custom_path.strip():
+            candidate = Path(custom_path.strip()).expanduser()
+            if not candidate.exists():
+                st.sidebar.error(f"File not found: {candidate}")
+                return
+            target_path = str(candidate)
+        else:
+            st.sidebar.warning("Upload a CSV file or enter a valid local CSV path first.")
+            return
+
+        try:
+            with st.spinner("Running local Ollama mapping, entity cleaning & PostgreSQL load..."):
+                run_pipeline(csv_path=target_path, output_dir="outputs")
+            st.cache_data.clear()
+            st.sidebar.success("Pipeline complete! Dashboard refreshed from PostgreSQL.")
+            st.rerun()
+        except Exception as exc:
+            st.sidebar.error(f"Pipeline failed: {exc}")
+        finally:
+            if temp_file_path and temp_file_path.exists():
+                temp_file_path.unlink(missing_ok=True)
+
+
 def main() -> None:
     st.title("🛡️ Local AI Data Governance & Analytics")
     st.caption("Zero-data-leakage pipeline: Local Ollama LLM + PostgreSQL (`ai_data_governance`) + Live Dashboard")
+
+    _render_ingest_sidebar()
+    st.sidebar.divider()
 
     try:
         kpi_df, audit_df = load_live_data()
     except Exception as exc:
         st.error(f"Could not connect to PostgreSQL `ai_data_governance`: {exc}")
-        st.info("Run `python main.py` first to ingest and populate the database.")
+        st.info("Upload a CSV in the sidebar or run `python main.py` to populate the database.")
         return
 
     # Sidebar filters
-    st.sidebar.header("Filters")
+    st.sidebar.header("🔍 Filters")
     segments = sorted(kpi_df["segment"].unique().tolist())
     selected_segments = st.sidebar.multiselect("Segment", segments, default=segments)
 
@@ -67,9 +114,9 @@ def main() -> None:
 
     # Top KPIs
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Total Primary Metric", f"${filtered['primary_metric'].sum():,.2f}")
+    c1.metric("Total Primary Metric", f"{filtered['primary_metric'].sum():,.2f}")
     profit_sum = filtered["profit_value"].sum() if filtered["profit_value"].notna().any() else 0.0
-    c2.metric("Total Profit", f"${profit_sum:,.2f}")
+    c2.metric("Total Profit / Numeric", f"{profit_sum:,.2f}")
     avg_margin = filtered["margin_pct"].mean() if filtered["margin_pct"].notna().any() else 0.0
     c3.metric("Avg Margin %", f"{avg_margin:.2f}%")
     c4.metric("Flagged Anomalies", f"{int(filtered['is_anomaly'].sum()):,} / {len(filtered):,}")
@@ -133,7 +180,7 @@ def main() -> None:
         if summary_path.exists():
             st.markdown(summary_path.read_text(encoding="utf-8"))
         else:
-            st.warning("`outputs/executive_summary.md` not found. Run `python main.py` to generate it.")
+            st.warning("`outputs/executive_summary.md` not found. Run the pipeline to generate it.")
 
     with tab_data:
         st.subheader("Standardized Records (`universal_kpi_view`)")
